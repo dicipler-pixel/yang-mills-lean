@@ -1,0 +1,4 @@
+LP status 0 largest possible smallest weight (float) 0.2727272727272727
+exact: face sums all 20/11: True | link sums <= 1: True | all weights > 0: True | smallest weight 3/11 | link sums [Fraction(1, 1)]
+Hall: smallest slack over all 2047 face sets 0 at (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10)
+RESULT: the uniform split 20/11 IS a feasible allocation with all weights positive (exact).

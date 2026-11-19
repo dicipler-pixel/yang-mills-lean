@@ -1,0 +1,8 @@
+lam 1   ECUT 30  n 151    E0(shared) in [5.794723200, 5.794723422]   2g(4) in [5.794768582, 5.794768592]   Delta in [-0.000045392, -0.000045160]  NEGATIVE (certified: sharing lowers the vacuum)
+lam 2   ECUT 30  n 151    E0(shared) in [11.112739400, 11.112757120]   2g(4) in [11.113690430, 11.113690440]   Delta in [-0.000951040, -0.000933310]  NEGATIVE (certified: sharing lowers the vacuum)
+lam 3   ECUT 50  n 760    E0(shared) in [15.891177300, 15.891177794]   2g(4) in [15.896360882, 15.896360892]   Delta in [-0.005183592, -0.005183088]  NEGATIVE (certified: sharing lowers the vacuum)
+lam 4   ECUT 50  n 760    E0(shared) in [20.143912300, 20.143922445]   2g(4) in [20.158836940, 20.158836950]   Delta in [-0.014924650, -0.014914495]  NEGATIVE (certified: sharing lowers the vacuum)
+lam 6   ECUT 60  n 1343   E0(shared) in [27.390807800, 27.390878551]   2g(4) in [27.437636654, 27.437636664]   Delta in [-0.046828864, -0.046758103]  NEGATIVE (certified: sharing lowers the vacuum)
+lam 8   ECUT 60  n 1343   E0(shared) in [33.488232900, 33.489784845]   2g(4) in [33.572641208, 33.572641218]   Delta in [-0.084408318, -0.082856363]  NEGATIVE (certified: sharing lowers the vacuum)
+control: false lower bound g(4,3) >= 7.949180443 accepted? False (must be False)
+done in 157.8 s
