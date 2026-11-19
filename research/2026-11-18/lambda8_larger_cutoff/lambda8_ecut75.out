@@ -1,0 +1,34 @@
+ECUT 75 retained states 2916 hidden reached 2836 build 16.9 s
+proposal {'lam': '8', 'ECUT': 75, 's': '26/40', 'N': 25, 'e': '10760762/1000000', 'z': '4129219/100000'}
+{
+ "lam": "8",
+ "ECUT": "75",
+ "n": 2916,
+ "hidden_reached": 2836,
+ "boundary_states": 1591,
+ "c_plus": "226/3",
+ "s": "26/40",
+ "e": "10760762/1000000",
+ "z": "4129219/100000",
+ "status": "CERTIFIED",
+ "d": "52866143/750000",
+ "d_float": 70.48819066666667,
+ "kappa": "49/40",
+ "floor_pivots": 351,
+ "float_mu0": 33.4891956745312,
+ "float_mu1": 41.29283105657527,
+ "r": "1339567827/40000000",
+ "r_float": 33.489195675,
+ "negative_eigenvalues_of_K": 1,
+ "inertia_info": {
+  "worst_radius_over_centre": 4.134046892476008e-05,
+  "limbs_K": 3,
+  "limbs_X": 2
+ },
+ "control_z": "5161729/125000",
+ "control_negative_eigenvalues": 2,
+ "gap_lower": "312119773/40000000",
+ "gap_float": 7.802994325,
+ "reference_gap": 7.803420118855,
+ "seconds": 698.5788531303406
+}

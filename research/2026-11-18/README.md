@@ -59,7 +59,20 @@ The weights were proposed by an LP and accepted only after the exact rational ch
 
 **The 12 Nov strengthener's weak point 3.** At λ = 8 and ECUT 60 the certified gap 7.792135 lost 0.011 to the boundary.
 
-**This run.** The same unchanged certificate, at ECUT 75. The result is in `lambda8_ecut75.out` and `.json`.
+**This run.** The same unchanged certificate, at ECUT 75, with 2916 retained states.
+
+**Result: CERTIFIED.** The gap is at least 312119773/40000000 = 7.802994, against the ECUT 250 reference of 7.803420. The loss to the boundary falls from 0.011 to 0.00043.
+
+| quantity | value |
+|---|---|
+| upper bound on E₀ | r = 33.489195675 |
+| test point | z = 41.29219 |
+| hidden floor | d = 70.488 (s = 26/40) |
+| negative eigenvalues of K(z) | exactly 1 |
+| control above E₁ | 2 negative eigenvalues, rejected |
+| run time | 699 s |
+
+The result is in `lambda8_ecut75.out` and `.json`.
 
 ## Still open after today
 
