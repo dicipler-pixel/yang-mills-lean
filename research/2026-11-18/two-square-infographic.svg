@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1150" viewBox="0 0 1200 1150" role="img" aria-labelledby="title desc">
+<title id="title">What one shared link changes</title><desc id="desc">In Jeromie Beasley's finite SU(3) two-plaquette model at alpha one, the shared-minus-disjoint vacuum energy first differs at fourth order in lambda. The leading coefficient is negative 327 over 10723328. A separate certificate gives a finite-cell spectral gap lower bound at lambda eight.</desc>
+<style>
+text{font-family:'DejaVu Sans',sans-serif;fill:#edf5f9}.kicker,.label,.tag{font-family:'DejaVu Sans Mono',monospace;font-weight:bold;letter-spacing:1.7px;fill:#69e3d0}.kicker{font-size:19px}.title{font-size:63px;font-weight:bold;letter-spacing:-1.8px}.sub{font-size:24px;fill:#b9cad5}.label{font-size:17px}.tag{font-size:15px}.heading{font-size:30px;font-weight:bold}.body{font-size:21px;fill:#c6d8e1}.note{font-size:17px;fill:#abc1ce}.eq{font-size:42px;font-weight:bold;fill:#f8d491}.big{font-size:46px;font-weight:bold;fill:#69e3d0}.gold{fill:#f8d491}.diagram{stroke:#76b9cb;stroke-width:4;fill:#163140;stroke-linejoin:round}.node{fill:#e5f1f6}
+</style>
+<rect width="1200" height="1150" fill="#0b1723"/><path d="M54 46 H1146" stroke="#315361" stroke-width="2"/><path d="M54 46 H217" stroke="#69e3d0" stroke-width="4"/>
+<text x="54" y="82" class="kicker">FINITE LATTICE  /  SU(3) YANG–MILLS  /  α = 1</text>
+<text x="54" y="156" class="title">What one shared link changes</text>
+<text x="56" y="198" class="sub">Two squares, joined or apart. Does the vacuum energy change?</text>
+<rect x="54" y="232" width="532" height="218" rx="18" fill="#112535"/><rect x="614" y="232" width="532" height="218" rx="18" fill="#112535"/>
+<text x="82" y="267" class="label">01  /  DISJOINT</text><text x="642" y="267" class="label">02  /  SHARED LINK</text>
+<g class="diagram"><path d="M214 288h67v67h-67z M354 288h67v67h-67z"/><path d="M795 288h164v67H795z"/><path d="M877 288v67" stroke="#f8d491" stroke-width="8"/></g>
+<g class="node"><circle cx="214" cy="288" r="4"/><circle cx="281" cy="288" r="4"/><circle cx="214" cy="355" r="4"/><circle cx="281" cy="355" r="4"/><circle cx="354" cy="288" r="4"/><circle cx="421" cy="288" r="4"/><circle cx="354" cy="355" r="4"/><circle cx="421" cy="355" r="4"/><circle cx="795" cy="288" r="4"/><circle cx="877" cy="288" r="4"/><circle cx="959" cy="288" r="4"/><circle cx="795" cy="355" r="4"/><circle cx="877" cy="355" r="4"/><circle cx="959" cy="355" r="4"/></g>
+<text x="82" y="396" class="heading">Independent vacua add.</text><text x="82" y="426" class="body">Reference energy: 2g(4, λ).</text>
+<text x="642" y="396" class="heading">Both squares share one link.</text><text x="642" y="426" class="body">Compare its ground energy E₀(shared).</text>
+<rect x="54" y="474" width="1092" height="198" rx="19" fill="#172c37"/><rect x="54" y="474" width="7" height="198" rx="3" fill="#f8d491"/>
+<text x="84" y="512" class="label gold">EXACT SMALL-λ RESULT</text>
+<text x="84" y="575" class="eq">Δ(λ) = −(327 / 10,723,328) λ⁴ + O(λ⁵)</text>
+<text x="84" y="618" class="body">Δ = E₀(shared) − 2g(4, λ). The first three orders cancel.</text>
+<text x="84" y="648" class="note">Negative Δ means the shared-link vacuum sits lower.</text>
+<text x="54" y="729" class="label">WHY FOUR?</text>
+<text x="54" y="770" class="heading">To visit both and return: two insertions per square.</text>
+<text x="54" y="807" class="body">On the shared link, the intermediate energy splits into representation channels.</text>
+<text x="54" y="838" class="body">The mean stays 32/3, but the mean reciprocal rises, making the shift negative.</text>
+<path d="M54 868 H1146" stroke="#315361" stroke-width="2"/>
+<text x="54" y="907" class="label">SEPARATE RESULT  /  FINITE-CELL SPECTRAL GAP AT λ = 8</text>
+<text x="54" y="966" class="big">E₁ − E₀ ≥ 7.802994325</text>
+<text x="54" y="1003" class="body">The certificate bounds omitted states; it does not rely on the truncated spectrum alone.</text>
+<path d="M54 1035 H1146" stroke="#315361" stroke-width="2"/>
+<text x="54" y="1075" class="tag">JEROMIE BEASLEY   /   TWO-SQUARE RESEARCH NOTE   /   NOV 2026</text>
+<text x="54" y="1107" class="note">Finite-graph results only. No continuum mass gap or distance-dependent force is claimed.</text>
+</svg>
