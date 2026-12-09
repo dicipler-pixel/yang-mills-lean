@@ -1,0 +1,26 @@
+Recorded before packaging, from the calculation discussed in the chat.
+
+Single loop, lambda/alpha = 100.
+Columns: cutoff N | z | negative pivots: original floor, then 1, 2, 3 refinements
+14 | 57    | 9 2 2 1
+14 | 57.9  | 9 2 2 2
+14 | 59    | 10 2 2 2
+15 | 57    | 8 1 1 1
+15 | 57.9  | 8 2 2 2
+15 | 59    | 9 2 2 2
+16 | 57    | 6 1 1 1
+16 | 57.9  | 6 2 1 1
+16 | 59    | 7 2 2 2
+
+Uncorrected variational block: N=14 at 38.7 has one negative pivot;
+N=17 at 38.59 has one; N=14 at 59 has two.
+
+Single-loop interface at N=15 (136 retained states):
+squared speed = 80000
+connection energy = 10581880000/9
+contribution from the second omitted shell = 600000000
+The block formula and direct auxiliary self-commutator gave the same energy.
+
+Two plaquettes at lambda/alpha = 4, 19 retained states:
+coupling Gram rank = 14
+squared speed = 208
