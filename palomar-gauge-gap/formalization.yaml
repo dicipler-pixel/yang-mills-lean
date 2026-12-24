@@ -29,8 +29,8 @@ sources:
       Theorem 2.1 there states, for compact connected Lie groups and finite connected simple graphs
       containing a cycle, that the first nonzero eigenvalue of the electric operator on gauge-invariant
       functions is the least Casimir eigenvalue times the least weight of a simple cycle. The present
-      result was reached separately and concerns link resampling instead of the Laplacian, for general
-      compact groups and multigraphs. It is recorded as adapting that theorem because the dependence on
+      statement concerns link resampling instead of the Laplacian and allows general compact groups and
+      multigraphs. It is recorded as adapting that theorem because the dependence on
       the least cycle weight already appears there. The proof in that paper's supplement has not been
       compared with the one here. This is an arXiv preprint in physics.gen-ph.
   - title: "The Jackknife Estimate of Variance"
@@ -38,7 +38,13 @@ sources:
     type: "paper"
     id: "https://doi.org/10.1214/aos/1176345462"
     relationship: "background"
-    note: "The inequality with constant 1 and the ANOVA-type decomposition."
+    note: "The inequality with constant 1 and the ANOVA-type decomposition, for symmetric statistics."
+  - title: "An Efron-Stein Inequality for Nonsymmetric Statistics"
+    authors: ["J. Michael Steele"]
+    type: "paper"
+    id: "https://doi.org/10.1214/aos/1176349952"
+    relationship: "background"
+    note: "The inequality with constant 1 for general functions of independent variables."
   - title: "Spin Network States in Gauge Theory"
     authors: ["John C. Baez"]
     type: "paper"

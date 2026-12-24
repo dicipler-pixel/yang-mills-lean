@@ -53,6 +53,15 @@ theorem su3_gauge_gap_length_iff {V E : Type*} [Fintype E] [DecidableEq E]
     ↔ ∀ l : List (E × Bool), IsClosedTrail src tgt l → k ≤ l.length :=
   gauge_gap_length_iff ν src tgt k
 
+/-- `SU(3)` carries a Haar probability measure for its Borel sets, so the measure hypotheses can be
+met. -/
+theorem exists_haar_su3 : ∃ (_ : MeasurableSpace SU3) (_ : BorelSpace SU3) (ν : Measure SU3),
+    IsProbabilityMeasure ν ∧ ν.IsHaarMeasure := by
+  letI : MeasurableSpace SU3 := borel SU3
+  haveI : BorelSpace SU3 := ⟨rfl⟩
+  refine ⟨inferInstance, inferInstance, Measure.haarMeasure ⊤, ⟨?_⟩, inferInstance⟩
+  exact Measure.haarMeasure_self
+
 /-- The boundary of a square is a closed trail of length four. -/
 theorem square_isClosedTrail : IsClosedTrail (fun e : Fin 4 => e) (fun e : Fin 4 => e + 1)
     [(0, true), (1, true), (2, true), (3, true)] := by

@@ -22,29 +22,38 @@ of every closed trail (a nonempty closed walk that uses no link twice).
 if and only if every closed trail has at least `k` links. For a simple graph with a cycle the best
 constant is the girth.
 
-Without gauge invariance the inequality is the Efron–Stein inequality and its constant is 1. Gauge
-invariance raises the constant to the weight of the lightest closed trail, and no further.
+Without gauge invariance and with unit weights this is the Efron–Stein inequality, with constant 1.
+Gauge invariance raises the constant from 1 to the length of the shortest closed trail, and no
+further. In other words, the best constant is the spectral gap, on gauge-invariant functions, of the
+heat-bath dynamics that resamples link `e` at rate `w e`. It is an exact case of a symmetry improving
+the Efron–Stein constant, which concerns probabilists working on product spaces and mathematicians
+working on lattice gauge theory.
 
 ## Why it holds
 
 1. The operators `𝔼_e` commute, are idempotent, and are symmetric in `L²`. They split `ψ` into
    orthogonal components `ψ_S`, indexed by sets `S` of links: `ψ_S` is fixed by `𝔼_e` for `e ∉ S` and
    killed by `𝔼_e` for `e ∈ S`. The right side of the inequality counts `ψ_S` with weight `w(S)`.
-2. **Leaf lemma.** If some vertex meets `S` exactly once, then `ψ_S = 0`. A gauge transformation at
+2. **Leaf lemma.** Count the ends of links of `S` at each vertex, a loop counting twice. If some
+   vertex has exactly one such end, then `ψ_S = 0`. A gauge transformation at
    that vertex moves the one link of `S` there to any chosen value. It changes other links only outside
    `S`, on which `ψ_S` does not depend. So `ψ_S` does not depend on that link either, and averaging over
    the link both fixes it and kills it.
-3. A nonempty set of links that no vertex meets exactly once contains a closed trail, so `w(S) ≥ m`.
-4. **Sharpness.** For a closed trail, take a continuous class function with mean zero, evaluated on
-   the holonomy around the trail. Resampling a link of the trail averages it to zero, and resampling
-   any other link leaves it unchanged. This gives equality.
+3. A nonempty set of links with no vertex of this kind contains a closed trail, so `w(S) ≥ m`.
+4. **Sharpness.** For a closed trail, take a continuous class function with mean zero that is not
+   identically zero, which exists because `G` is nontrivial and Hausdorff, and evaluate it on the
+   holonomy around the trail. Resampling a link of the trail averages it to zero, and resampling any
+   other link leaves it unchanged. Its variance is positive, so this gives equality with both sides
+   nonzero.
 
 No representation theory is used: neither Peter–Weyl nor Casimir operators.
 
 ## Relation to earlier work
 
 - The inequality with constant 1 goes back to B. Efron and C. Stein, *The Jackknife Estimate of
-  Variance*, Ann. Statist. 9 (1981), 586–596, whose ANOVA-type decomposition is the one in step 1.
+  Variance*, Ann. Statist. 9 (1981), 586–596, whose ANOVA-type decomposition is the one in step 1, and
+  J. M. Steele, *An Efron-Stein Inequality for Nonsymmetric Statistics*, Ann. Statist. 14 (1986),
+  753–758.
 - In representation-theoretic language, step 2 is the familiar fact that a spin network has no vertex
   with exactly one nontrivially labelled edge; see J. C. Baez, *Spin Network States in Gauge Theory*,
   Adv. Math. 117 (1996), 253–272.
@@ -76,7 +85,7 @@ No claim of priority is made beyond this account.
 | `GaugeGap/Gauge.lean` | Leaf lemma and the inequality |
 | `GaugeGap/Trails.lean` | Closed trails in leafless link sets |
 | `GaugeGap/Sharp.lean` | Holonomies, class functions and optimality |
-| `Checks.lean` | The hypotheses hold for `SU(3)`; a square is a closed trail of length 4 |
+| `Checks.lean` | The hypotheses hold for `SU(3)`, and its Haar probability measure exists; a square is a closed trail of length 4 |
 
 ## Checking it
 
@@ -84,7 +93,7 @@ No claim of priority is made beyond this account.
     lake build
     bash scripts/compare.sh
 
-The last command runs `lake comparator`, which confirms that `Solution` proves exactly the statements
+The last command needs `python3` and `bubblewrap`. It runs `lake comparator`, which confirms that `Solution` proves exactly the statements
 in `Challenge` from the axioms `propext`, `Quot.sound` and `Classical.choice`, and replays the proofs in
 Lean's kernel and in two independent kernels.
 
