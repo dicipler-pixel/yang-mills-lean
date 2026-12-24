@@ -1,0 +1,27 @@
+1. LOOP-CORE RULE, exact, random gauge-invariant interacting measures
+  Z2 beta=0.0: 128 cuts, 112 loop-free; most kept by a loop-free cut 2e-31; worst S(K)-S(core K) 1e-16
+  Z2 beta=1.0: 128 cuts, 112 loop-free; most kept by a loop-free cut 8e-31; worst S(K)-S(core K) 3e-16
+  Z2 beta=3.0: 128 cuts, 112 loop-free; most kept by a loop-free cut 3e-32; worst S(K)-S(core K) 1e-16
+  Z3 beta=0.0: 128 cuts, 112 loop-free; most kept by a loop-free cut 5e-29; worst S(K)-S(core K) 3e-16
+  Z3 beta=1.0: 128 cuts, 112 loop-free; most kept by a loop-free cut 2e-30; worst S(K)-S(core K) 1e-16
+  Z3 beta=3.0: 128 cuts, 112 loop-free; most kept by a loop-free cut 1e-29; worst S(K)-S(core K) 3e-16
+  S3 beta=0.0: 128 cuts, 112 loop-free; most kept by a loop-free cut 2e-27; worst S(K)-S(core K) 6e-16
+  S3 beta=1.0: 128 cuts, 112 loop-free; most kept by a loop-free cut 1e-25; worst S(K)-S(core K) 2e-15
+  S3 beta=3.0: 128 cuts, 112 loop-free; most kept by a loop-free cut 6e-25; worst S(K)-S(core K) 6e-16
+  control, gauge symmetry broken: loop-free cut now keeps 0.0487
+2. TRIANGLE + SQUARE, no interaction
+  survival polynomial, powers 0..4: [0. 0. 0. 1. 4.]  slope/value at p=1: 3.8
+3. SU(3), two squares sharing a link, Wilson weight exp(beta/3 Re tr) on each square
+  beta   raw overlap   angle overlap   order disagreement   kept by one square
+  0.001   0.00006       0.00006         0.00006              0.00000
+      1   0.06002       0.06448         0.06434              0.00361
+      2   0.12674       0.14308         0.14161              0.01631
+      4   0.24744       0.30104         0.28708              0.07001
+      6   0.29209       0.40651         0.37141              0.13360
+      9   0.23837       0.47099         0.41548              0.19097
+     12   0.16708       0.48775         0.42580              0.21375
+     18   0.08739       0.49457         0.42985              0.22979
+     25   0.04887       0.49664         0.43106              0.23669
+  limit                 0.50000         0.43301              0.25000   (Gaussian argument in the note)
+4. INDEPENDENT CHECK at beta=6, 200000 random SU(3) pairs
+  raw overlap 0.2933 (exact 0.2921); kept by one square 0.1333 (exact 0.1336)
