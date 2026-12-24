@@ -28,6 +28,8 @@ open MeasureTheory Function
 
 namespace GaugeGap
 
+section Definitions
+
 variable {G V E F : Type*} [Group G]
 
 /-- The gauge action of `g : V → G` on link variables `U : E → G`. The link `e` runs from `src e`
@@ -55,6 +57,8 @@ def IsWalk (src tgt : E → V) : V → List (E × Bool) → V → Prop
 trail of length one, and two links with the same ends form one of length two. -/
 def IsClosedTrail (src tgt : E → V) (l : List (E × Bool)) : Prop :=
   l ≠ [] ∧ (l.map Prod.fst).Nodup ∧ ∃ u, IsWalk src tgt u l u
+
+end Definitions
 
 /-- **Optimal constants in the gauge-invariant Efron–Stein inequality.** Let `G` be a nontrivial
 compact Hausdorff second countable group with Haar probability measure `ν`, let `E` be a finite set
