@@ -14,7 +14,7 @@ All ranges are in λ for H = C + λΣ(N − Re tr U), three dimensions, tr t^a t
 - fusion of the shared link into its output channels before taking norms;
 - a quadratic majorant whose fixed point bounds the vacuum in every box.
 
-This work reached those steps independently and later. **They are Umeno's, and are credited to him.** A companion paper, [zenodo.24029470](https://doi.org/10.5281/zenodo.24029470) (7 November), sharpens the bounds; only its record page was read.
+This work reached those steps later. Its working files show no sign that this paper had been seen; two of his earlier papers, on finite clusters, were known from their abstracts or a listing. **The steps are Umeno's, and are credited to him.** A companion paper, [zenodo.24029470](https://doi.org/10.5281/zenodo.24029470) (7 November), sharpens the bounds; only its record page was read.
 
 What is different here:
 

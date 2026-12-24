@@ -54,7 +54,7 @@ Proofs in [CONSEQUENCES.md](CONSEQUENCES.md).
 No person has refereed this yet.
 
 ## Related work
-A gap and confinement at strong coupling, uniform in the volume, were already proved by others. The equation for the logarithm of the vacuum, its trace norm and the quadratic majorant were published by Umeno on 6 November 2026 for SU(3); this work reached them later and independently, and credits him. Daugherty, Ward and Ryan (19 December 2026) have the closest results by a different method. The range and the floor here are larger for SU(2), SU(3) and SU(4); theirs reaches further from SU(5) on and at large N. Details and sources: [PRIOR_ART_v2.md](PRIOR_ART_v2.md).
+A gap and confinement at strong coupling, uniform in the volume, were already proved by others. The equation for the logarithm of the vacuum, its trace norm and the quadratic majorant were published by Umeno on 6 November 2026 for SU(3); this work reached them later, without having seen that paper, and credits him. Daugherty, Ward and Ryan (19 December 2026) have the closest results by a different method. The range and the floor here are larger for SU(2), SU(3) and SU(4); theirs reaches further from SU(5) on and at large N. Details and sources: [PRIOR_ART_v2.md](PRIOR_ART_v2.md).
 
 Two later additions build on Daugherty, Ward and Ryan: every single level for SU(2) and SU(3) ([LEVELS_ONE_BY_ONE.md](LEVELS_ONE_BY_ONE.md)), and the existence of a string tension for all λ < λ_c ([STRING_TENSION.md](STRING_TENSION.md)).
 
