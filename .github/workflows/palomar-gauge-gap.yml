@@ -31,7 +31,6 @@ jobs:
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
       - name: Fetch Mathlib cache
         run: |
-          [ -f lake-manifest.json ] || lake update
           lake exe cache get
       - name: Build
         run: |
@@ -39,9 +38,11 @@ jobs:
           lake build 2>&1 | tee build.log
           s=${PIPESTATUS[0]}
           exit $s
+      - name: The committed manifest is the one Lake uses
+        run: git diff --exit-code -- lake-manifest.json
       - name: No sorry outside the statement file
         run: |
-          ! grep -rnE "\\b(sorry|admit|native_decide|axiom)\\b" --include=*.lean GaugeGap Solution.lean
+          ! grep -rnE "\b(sorry|admit|native_decide|axiom)\b" --include=*.lean GaugeGap Solution.lean
       - name: Compare Solution with Challenge
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq bubblewrap
