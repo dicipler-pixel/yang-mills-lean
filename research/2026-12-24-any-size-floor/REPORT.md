@@ -25,7 +25,7 @@ The full proof is in [THEOREM.md](THEOREM.md).
 
 ![Floor and range compared](any_size_floor_comparison.png)
 
-Panel a: the proved floor for SU(3). Panel b: how far in λ a gap is proved, for each N.
+Panel a: the proved floor for SU(3). The curves that start at 16/3 are for gauge-invariant states. The flat orange line at 0.412 is for all states, so it must not be set against them; for all states ours is a quarter of the blue curve, 0.666 at λ = 0.1. The picture predates the higher floor of [STRONGER_FLOOR.md](STRONGER_FLOOR.md). Panel b: how far in λ a gap is proved, for each N.
 
 ## Why it works
 1. The vacuum is written as ψ = e^T. The total energy, which grows with the box, drops out of the equation for T.

@@ -42,7 +42,7 @@ What is different here:
 | 3 | 0.1333 (0.1435 extended) | 0.100 | 0.412 | 0.666 | 1.6 |
 | 4 | 0.1563 | 0.120 | 0.64 | 0.903 | 1.4 |
 
-"All states" means that charges may sit anywhere. The floor here is then C_F√(1 − λ/λ_c), because the least nonconstant block is one link. For gauge-invariant states our floor starts 4 times higher. No like-for-like value of theirs for those states is quoted here.
+"All states" means that charges may sit anywhere. The floor here is then C_F√(1 − λ/λ_c), because the least nonconstant block is one link. For gauge-invariant states our floor starts 4 times higher. For those states, SU(3) at λ = 0.05, their level comparison gives 0.473·16/3 = 2.52, against 4.216 here and 4.685 in [STRONGER_FLOOR.md](STRONGER_FLOOR.md).
 
 **Where theirs goes further:** range from N = 5 on; a range that survives large N at fixed g²N; every level compared one by one; an area law for Wilson loops in space; screening of adjoint charges; vortex insertions; one infinite-volume string tension. Two results here now build on theirs: [LEVELS_ONE_BY_ONE.md](LEVELS_ONE_BY_ONE.md) and [STRING_TENSION.md](STRING_TENSION.md).
 
