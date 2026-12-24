@@ -1,3 +1,5 @@
+> **SUPERSEDED:**  see [conferral-REPORT-v2.md](conferral-REPORT-v2.md). Wrong or incomplete here: C = 0 across a free link also needs the two sides independent and an irreducible character; the cut does change the single-loop averages; 9.81 is a one-step factor, not a rate per cube (it settles near 8.54); the Z3 covariance data column omitted the complex conjugate (it holds the real-part covariance); conferral is the known lattice connected correlator plus a covariance term, not a new quantity.
+
 # Conferral: what two loops share that neither holds alone
 
 Jeromie Beasley, 24 December 2026.

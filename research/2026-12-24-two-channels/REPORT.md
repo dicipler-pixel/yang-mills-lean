@@ -1,3 +1,5 @@
+> **SUPERSEDED:**  see [two-channels-REPORT-v2.md](two-channels-REPORT-v2.md). Wrong here: the Z4 ordinary channel looked blind only because a complex conjugate was missing; the orientation-odd channel is not heavier everywhere (equal for Z4 to Z8, lighter for 2T) and, depending on the path, is not a single state or a mass of the gauge-invariant theory; "nobody measures" it is unsupported (path-joined loop correlators are standard); the flux identity does not explain the decay, its control rate is not 1-1/N for Z4, and C is not half of the ordinary correlator.
+
 # Two channels in the two-loop correlator
 
 **Jeromie Beasley** — 24 December 2026
