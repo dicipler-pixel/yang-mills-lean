@@ -1,0 +1,42 @@
+# Build the self-contained Palomar package in palomar-gauge-gap/ on its own toolchain.
+name: Palomar gauge gap
+
+on:
+  push:
+    paths: ["palomar-gauge-gap/**", ".github/workflows/palomar-gauge-gap.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gauge-gap-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: palomar-gauge-gap
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Install Lean
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          bash "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain "$(cat lean-toolchain)"
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch Mathlib cache
+        run: |
+          [ -f lake-manifest.json ] || lake update
+          lake exe cache get
+      - name: Build
+        run: |
+          set +e
+          lake build 2>&1 | tee build.log
+          s=${PIPESTATUS[0]}
+          echo "===MANIFEST"; cat lake-manifest.json
+          exit $s
