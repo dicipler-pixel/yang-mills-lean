@@ -18,3 +18,9 @@
 - **Wrong claim corrected.** The first prior-art file said the method was different from all published work. Umeno's paper of 6 November 2026 has the vacuum equation, the trace norm and the majorant. Found through the reference list of Daugherty, Ward and Ryan.
 - **Open item partly closed.** One-by-one bounds on levels: proved for SU(2) up to λ = 0.042 and SU(3) up to 0.1018, using their certified constants. Open beyond that.
 - **Open item partly closed.** A string tension exists for the Wilson-line potential on the whole range. Open for the lowest energy of the sector.
+
+## 24 December 2026, reading five of the author's papers
+
+- In: Count Me as One, The Offset Speed Limit, The Weight Between, the Exit Line, the vacuum disk, the Flock breakdown. Notes and exact extent read: READING_HIS_FIVE_PAPERS.md.
+- Out: rung +1 of The Weight Between's ladder identified for the vacuum as the energy-weighted sum rule (standard result), checked on one square. Gives a ceiling S_1/S_0 beside the floor.
+- Next: bound <|grad K|^2>/Var(K) in the lattice vacuum so the ceiling is a number for every size.
