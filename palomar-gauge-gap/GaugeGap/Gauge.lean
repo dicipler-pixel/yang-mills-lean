@@ -78,9 +78,9 @@ theorem IsGaugeInvariant.avgC [ν.IsHaarMeasure] {src tgt : E → V} {ψ : C(E �
 def invariantSubmodule (G F : Type*) [Group G] [TopologicalSpace G] [NormedAddCommGroup F]
     [InnerProductSpace ℝ F] (src tgt : E → V) : Submodule ℝ C(E → G, F) where
   carrier := {ψ | IsGaugeInvariant src tgt ψ}
-  add_mem' ha hb g U := by simp only [ContinuousMap.add_apply, ha g U, hb g U]
+  add_mem' ha hb g U := by simp only [add_apply, ha g U, hb g U]
   zero_mem' _ _ := rfl
-  smul_mem' c _ ha g U := by simp only [ContinuousMap.smul_apply, ha g U]
+  smul_mem' c _ ha g U := by simp only [smul_apply, ha g U]
 
 /-- **Leaf lemma.** A gauge-invariant function killed by averaging over each link of `S` and fixed
 by averaging over each other link vanishes when some vertex meets `S` exactly once. -/
@@ -172,12 +172,12 @@ theorem meanZero_bound [DecidableEq V] [ν.IsHaarMeasure] (src tgt : E → V) (w
     let K : Submodule ℝ C(E → G, F) :=
       { carrier := {χ | ∫ U, χ U ∂(Measure.pi fun _ : E => ν) = 0}
         add_mem' := fun {a b} ha hb => by
-          simp only [Set.mem_setOf_eq, ContinuousMap.add_apply] at *
+          simp only [Set.mem_setOf_eq, add_apply] at *
           rw [integral_add (integrable_of_continuous a.continuous)
             (integrable_of_continuous b.continuous), ha, hb, add_zero]
         zero_mem' := by simp
         smul_mem' := fun c a ha => by
-          simp only [Set.mem_setOf_eq, ContinuousMap.smul_apply] at *
+          simp only [Set.mem_setOf_eq, smul_apply] at *
           rw [integral_smul, ha, smul_zero] }
     have hmean : ∫ U, φ U ∂(Measure.pi fun _ : E => ν) = 0 :=
       comp_mem (P := fun e => avgC (F := F) ν e) K

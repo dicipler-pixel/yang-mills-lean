@@ -63,7 +63,7 @@ theorem apply_comp_of_mem (hc : ∀ e f x, P e (P f x) = P f (P e x)) (hi : ∀ 
       simp only [comp]
       by_cases hae : a = e
       · subst hae
-        rw [apply_comp hc, if_pos heS, map_sub, hi, sub_self, comp_zero]
+        rw [apply_comp hc, ite_eq_left heS, map_sub, hi, sub_self, comp_zero]
       · exact apply_comp_of_mem hc hi heS l _ ((List.mem_cons.1 h).resolve_left (Ne.symm hae))
 
 /-- The `S`-component is fixed by `P e` for `e ∉ S`. -/
@@ -74,7 +74,7 @@ theorem apply_comp_of_notMem (hc : ∀ e f x, P e (P f x) = P f (P e x))
       simp only [comp]
       by_cases hae : a = e
       · subst hae
-        rw [apply_comp hc, if_neg heS, hi]
+        rw [apply_comp hc, ite_eq_right heS, hi]
       · exact apply_comp_of_notMem hc hi heS l _ ((List.mem_cons.1 h).resolve_left (Ne.symm hae))
 
 /-- A submodule stable under every `P e` contains the components of its elements. -/
@@ -125,13 +125,13 @@ theorem weighted_bound (B : H →ₗ[ℝ] H →ₗ[ℝ] ℝ) (hpos : ∀ x, 0 �
         refine weighted_bound B hpos hc hi hs w l hl' x m fun S => ?_
         have key := h (S.erase a)
         have e1 : comp P (S.erase a) (a :: l) v = comp P S l x := by
-          simp only [comp, Finset.notMem_erase, if_false]
+          simp only [comp, Finset.notMem_erase, ite_false]
           refine comp_congr l _ fun e he => ?_
           have : e ≠ a := fun h => hal (h ▸ he)
           simp [this]
         have e2 : ((a :: l).map fun e => if e ∈ S.erase a then w e else 0).sum
             = (l.map fun e => if e ∈ S then w e else 0).sum := by
-          simp only [List.map_cons, List.sum_cons, Finset.notMem_erase, if_false, zero_add]
+          simp only [List.map_cons, List.sum_cons, Finset.notMem_erase, ite_false, zero_add]
           congr 1
           refine List.map_congr_left fun e he => ?_
           have : e ≠ a := fun h => hal (h ▸ he)
@@ -141,13 +141,13 @@ theorem weighted_bound (B : H →ₗ[ℝ] H →ₗ[ℝ] ℝ) (hpos : ∀ x, 0 �
         refine weighted_bound B hpos hc hi hs w l hl' y (m - w a) fun S => ?_
         have key := h (insert a S)
         have e1 : comp P (insert a S) (a :: l) v = comp P S l y := by
-          simp only [comp, Finset.mem_insert_self, if_true]
+          simp only [comp, Finset.mem_insert_self, ite_true]
           refine comp_congr l _ fun e he => ?_
           have : e ≠ a := fun h => hal (h ▸ he)
           simp [this]
         have e2 : ((a :: l).map fun e => if e ∈ insert a S then w e else 0).sum
             = w a + (l.map fun e => if e ∈ S then w e else 0).sum := by
-          simp only [List.map_cons, List.sum_cons, Finset.mem_insert_self, if_true]
+          simp only [List.map_cons, List.sum_cons, Finset.mem_insert_self, ite_true]
           congr 2
           refine List.map_congr_left fun e he => ?_
           have : e ≠ a := fun h => hal (h ▸ he)

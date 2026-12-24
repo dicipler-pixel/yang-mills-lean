@@ -67,8 +67,9 @@ theorem continuous_linkAvg (e : E) {ψ : (E → G) → F} (hψ : Continuous ψ) 
     Continuous (linkAvg ν e ψ) := by
   have h : Continuous (uncurry fun (U : E → G) (x : G) => ψ (update U e x)) :=
     hψ.comp (continuous_fst.update e continuous_snd)
-  have := continuous_parametric_integral_of_continuous (μ := ν) h isCompact_univ
-  simpa [linkAvg] using this
+  have h2 := continuous_parametric_integral_of_continuous (μ := ν) h isCompact_univ
+  simp only [Measure.restrict_univ] at h2
+  exact h2
 
 theorem linkAvg_update (e : E) (ψ : (E → G) → F) (U : E → G) (y : G) :
     linkAvg ν e ψ (update U e y) = linkAvg ν e ψ U := by
@@ -87,8 +88,10 @@ theorem linkAvg_comm (e f : E) {ψ : (E → G) → F} (hψ : Continuous ψ) :
   funext U
   change ∫ x, ∫ y, ψ (update (update U e x) f y) ∂ν ∂ν
     = ∫ y, ∫ x, ψ (update (update U f y) e x) ∂ν ∂ν
-  have hc : Continuous (uncurry fun (x y : G) => ψ (update (update U e x) f y)) :=
-    hψ.comp ((continuous_const.update e continuous_fst).update f continuous_snd)
+  have hu : Continuous fun p : G × G => update U e p.1 := continuous_const.update e continuous_fst
+  have hu2 : Continuous fun p : G × G => update (update U e p.1) f p.2 :=
+    hu.update f continuous_snd
+  have hc : Continuous (uncurry fun (x y : G) => ψ (update (update U e x) f y)) := hψ.comp hu2
   rw [integral_integral_swap (integrable_of_continuous hc)]
   refine integral_congr_ae (Filter.Eventually.of_forall fun y => ?_)
   refine integral_congr_ae (Filter.Eventually.of_forall fun x => ?_)
@@ -129,16 +132,16 @@ noncomputable def ip : C(E → G, F) →ₗ[ℝ] C(E → G, F) →ₗ[ℝ] ℝ :
     integrable_of_continuous (ψ.continuous.inner φ.continuous)
   LinearMap.mk₂ ℝ (fun ψ φ => ∫ U, inner ℝ (ψ U) (φ U) ∂(Measure.pi fun _ : E => ν))
     (fun ψ₁ ψ₂ φ => by
-      simp only [ContinuousMap.add_apply, inner_add_left]
+      simp only [add_apply, inner_add_left]
       exact integral_add (hI _ _) (hI _ _))
     (fun c ψ φ => by
-      simp only [ContinuousMap.smul_apply, real_inner_smul_left, smul_eq_mul]
+      simp only [smul_apply, real_inner_smul_left, smul_eq_mul]
       exact integral_const_mul c _)
     (fun ψ φ₁ φ₂ => by
-      simp only [ContinuousMap.add_apply, inner_add_right]
+      simp only [add_apply, inner_add_right]
       exact integral_add (hI _ _) (hI _ _))
     (fun c ψ φ => by
-      simp only [ContinuousMap.smul_apply, real_inner_smul_right, smul_eq_mul]
+      simp only [smul_apply, real_inner_smul_right, smul_eq_mul]
       exact integral_const_mul c _)
 
 theorem ip_apply (ψ φ : C(E → G, F)) :
