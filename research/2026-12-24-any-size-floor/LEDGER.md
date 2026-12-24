@@ -1,0 +1,15 @@
+# Ledger: what failed on the way
+
+| What was said | What happened |
+|---|---|
+| December journal: floor 3.87259 at λ = 1/24, proof open | the missing estimate is supplied; the number came out the same, then was improved twice |
+| "Three disjoint cuts must each carry flux" | false reason (two loops joined by one adjoint link). Replaced by a count at single corners; later not needed at all |
+| Worst-link norm, range 1/15, with cluster check 0.07797 | right, but counts each output twice. Replaced by adding over all links: 2/15 |
+| Range 0.1451151 with float cluster norms | wrong: a table without labels p+q ≥ 3 lost blocks. Exact fractions give 0.1435416 |
+| Ceiling (4/3)L for flux wound round a periodic box | not proved for SU(N); needs ⟨\|tr P\|²⟩ ≥ 1 in the vacuum |
+| "Exactly 2F levels in the first band, every box" | the count is closed 4-link paths. A cube less one face has 12, a 4×4 torus 48 |
+| A weight on every link to reach further | cannot close: the weight of the quark label would have to be at least 1 |
+| Curvature route with large-N scaling | a proof with λ_H = N²/(256m), m faces per link, was written, then set aside: Daugherty, Ward and Ryan already have a much better constant |
+| First static-charge test on one SU(2) square | failed its own calibration (loop operator 39.6, allowed 2); rebuilt with squared recoupling factors |
+| Gap test "floor with the factor set to 1 must fail" | uninformative for SU(2), whose gap rises with λ; a static-charge control was added |
+| Every single level at least s times its electric value | open. The product version is proved. One by one it does not follow from the norm bound alone (explicit 2 by 2 example in LEVELS.md) |
