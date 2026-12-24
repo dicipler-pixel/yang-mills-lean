@@ -172,12 +172,12 @@ theorem meanZero_bound [DecidableEq V] [ν.IsHaarMeasure] (src tgt : E → V) (w
     let K : Submodule ℝ C(E → G, F) :=
       { carrier := {χ | ∫ U, χ U ∂(Measure.pi fun _ : E => ν) = 0}
         add_mem' := fun {a b} ha hb => by
-          simp only [Set.mem_setOf_eq, add_apply] at *
+          simp only [Set.mem_ofPred_eq, add_apply] at *
           rw [integral_add (integrable_of_continuous a.continuous)
             (integrable_of_continuous b.continuous), ha, hb, add_zero]
         zero_mem' := by simp
         smul_mem' := fun c a ha => by
-          simp only [Set.mem_setOf_eq, smul_apply] at *
+          simp only [Set.mem_ofPred_eq, smul_apply] at *
           rw [integral_smul, ha, smul_zero] }
     have hmean : ∫ U, φ U ∂(Measure.pi fun _ : E => ν) = 0 :=
       comp_mem (P := fun e => avgC (F := F) ν e) K

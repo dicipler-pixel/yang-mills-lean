@@ -54,10 +54,14 @@ theorem continuous_hol (l : List (E × Bool)) : Continuous fun U : E → G => ho
   | cons d l ih =>
     have hd : Continuous fun U : E → G => dartVal U d := by
       obtain ⟨e, b⟩ := d
+      have he : Continuous fun U : E → G => U e := continuous_apply e
       cases b
-      · simpa [dartVal] using (continuous_apply e).inv
-      · simpa [dartVal] using continuous_apply e
-    simpa [hol] using hd.mul ih
+      · simpa [dartVal] using he.inv
+      · simpa [dartVal] using he
+    have h2 : (fun U : E → G => hol U (d :: l)) = fun U => dartVal U d * hol U l := by
+      funext U; simp [hol]
+    rw [h2]
+    exact hd.mul ih
 
 variable [CompactSpace G] [SecondCountableTopology G] [MeasurableSpace G] [BorelSpace G]
   (ν : Measure G) [IsProbabilityMeasure ν]
@@ -102,19 +106,22 @@ theorem exists_classFunction [ν.IsHaarMeasure] [T2Space G] [Nontrivial G] :
     exact h2
   have hHcl : ∀ g x, H (g * x * g⁻¹) = H x := by
     intro g x
-    have := integral_mul_right_eq_self (μ := ν) (fun k => h (k * x * k⁻¹)) g
-    rw [← this]
+    refine Eq.trans ?_ (integral_mul_right_eq_self (μ := ν) (fun k => h (k * x * k⁻¹)) g)
     refine integral_congr_ae (Filter.Eventually.of_forall fun k => ?_)
     simp [mul_assoc]
   have hH1 : H 1 = 1 := by
     have : ∀ k : G, h (k * 1 * k⁻¹) = 1 := fun k => by
       simpa using h1 (Set.mem_singleton (1 : G))
-    simp [H, this]
+    change ∫ k, h (k * 1 * k⁻¹) ∂ν = 1
+    rw [integral_congr_ae (Filter.Eventually.of_forall this)]
+    simp
   have hHa : H a = 0 := by
     have : ∀ k : G, h (k * a * k⁻¹) = 0 := fun k => by
       simpa using h0 (Set.mem_range_self (f := fun k : G => k * a * k⁻¹) k)
-    simp [H, this]
-  refine ⟨fun x => H x - ∫ y, H y ∂ν, hHc.sub continuous_const, fun g x => by rw [hHcl], ?_, ?_⟩
+    change ∫ k, h (k * a * k⁻¹) ∂ν = 0
+    rw [integral_congr_ae (Filter.Eventually.of_forall this)]
+    simp
+  refine ⟨fun x => H x - ∫ y, H y ∂ν, hHc.sub continuous_const, fun g x => by simp only [hHcl], ?_, ?_⟩
   · rw [integral_sub (integrable_of_continuous hHc) (integrable_const _)]
     simp
   · by_contra hcon
