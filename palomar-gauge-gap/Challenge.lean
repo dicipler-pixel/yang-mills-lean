@@ -12,7 +12,7 @@ theory, and consider only functions invariant under gauge transformations at the
 constant improves, and `gauge_gap_iff` determines it exactly: it is the least total weight of a
 closed trail. For unit weights on a simple graph it is the girth.
 
-Finite, disconnected and Lie groups are all covered, for example `SU(n)` with `n ≥ 2`; the graph may
+Finite, disconnected and Lie groups are all covered, for example `SU(3)`; the graph may
 have loops and multiple links, and need not be connected. If there is no closed trail, every real
 `m` is admissible, so gauge-invariant continuous functions are constant.
 
