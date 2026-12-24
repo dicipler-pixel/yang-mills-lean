@@ -1,0 +1,12 @@
+beta=     0  mean face=0.0004   C-even 4.0220 +- 0.0231   C-odd 3.9858 +- 0.0130
+beta=     1  mean face=0.0600   C-even 4.0200 +- 0.0102   C-odd 3.9838 +- 0.0126
+beta=     2  mean face=0.1288   C-even 3.7402 +- 0.0125   C-odd 3.8609 +- 0.0130
+beta=     3  mean face=0.2038   C-even 3.2824 +- 0.0129   C-odd 3.7704 +- 0.0047
+beta=   4.5  mean face=0.3215   C-even 2.4887 +- 0.0092   C-odd 3.5728 +- 0.0239
+beta=     6  mean face=0.4374   C-even 1.9487 +- 0.0013   C-odd 3.4299 +- 0.0231
+beta=     8  mean face=0.5661   C-even 1.7451 +- 0.0073   C-odd 3.3000 +- 0.0098
+beta=    11  mean face=0.6871   C-even 1.8775 +- 0.0056   C-odd 3.3148 +- 0.0111
+beta=    16  mean face=0.7871   C-even 2.0418 +- 0.0058   C-odd 3.3301 +- 0.0127
+beta=    25  mean face=0.8651   C-even 2.1798 +- 0.0072   C-odd 3.3548 +- 0.0071
+beta=    50  mean face=0.9329   C-even 2.2461 +- 0.0134   C-odd 3.3572 +- 0.0106
+beta=   150  mean face=0.9778   C-even 2.3094 +- 0.0037   C-odd 3.4041 +- 0.0111

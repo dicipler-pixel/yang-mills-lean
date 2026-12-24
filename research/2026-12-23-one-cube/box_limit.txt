@@ -1,0 +1,9 @@
+dimension 3  side 1  gap 2.313859  side^2*gap 2.314
+dimension 3  side 2  gap 1.496169  side^2*gap 5.985
+dimension 3  side 3  gap 0.851048  side^2*gap 7.659
+dimension 3  side 4  gap 0.519573  side^2*gap 8.313
+dimension 3  side 5  gap 0.346739  side^2*gap 8.668
+dimension 3  side 6  gap 0.247034  side^2*gap 8.893
+dimension 4  side 1  gap 1.759021  side^2*gap 1.759
+dimension 4  side 2  gap 1.035571  side^2*gap 4.142
+dimension 4  side 3  gap 0.553177  side^2*gap 4.979
