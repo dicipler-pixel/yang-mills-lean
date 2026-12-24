@@ -1,5 +1,7 @@
 # A floor under every energy, for a lattice box of any size
 
+> Added 24 December, evening: [STRONGER_FLOOR.md](STRONGER_FLOOR.md), [CEILING.md](CEILING.md), [ODD_AND_EVEN.md](ODD_AND_EVEN.md), [STRING_TENSION_v2.md](STRING_TENSION_v2.md), [MOMENT_LADDER.md](MOMENT_LADDER.md), [PRIOR_ART_v3.md](PRIOR_ART_v3.md).
+
 **Jeromie Beasley** — 24 December 2026
 
 **In plain words.** Take the lattice version of the strong force, with a fixed lattice spacing. Its vacuum is the state of lowest energy. This report proves that the next energy stays a definite amount above the vacuum, and that the amount does not shrink when the box is made larger. The same formula covers a quark and an antiquark held apart: their energy grows in proportion to the distance. The proof works when the magnetic coupling λ is small, which is strong coupling. It says nothing about the continuum limit, so it is not the mass gap of the Clay problem.

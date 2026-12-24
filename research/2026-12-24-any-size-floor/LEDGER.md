@@ -24,3 +24,11 @@
 - In: Count Me as One, The Offset Speed Limit, The Weight Between, the Exit Line, the vacuum disk, the Flock breakdown. Notes and exact extent read: READING_HIS_FIVE_PAPERS.md.
 - Out: rung +1 of The Weight Between's ladder identified for the vacuum as the energy-weighted sum rule (standard result), checked on one square. Gives a ceiling S_1/S_0 beside the floor.
 - Next: bound <|grad K|^2>/Var(K) in the lattice vacuum so the ceiling is a number for every size.
+
+## 24 December 2026, evening: six agents, then roles swapped
+
+- **In.** The gap between floor and ceiling; the two proofs nobody had attacked; the author's Living Web map; a second, independent ceiling derivation prepared with ChatGPT.
+- **Out.** A ceiling for every box on the whole range; a stronger floor on the whole range; odd and even states split; V∞/D has a limit along an axis; SU(2) range in three dimensions to 0.099747.
+- **Repaired.** Unfair comparison table; an overreach in the levels file; four lines in the string proof; a missing condition and four roundings in the moment ladder.
+- **Set aside.** Comparison with the uniform measure as a ceiling (218 and 8037 at the end of the range); 4C_F(2-s) for all couplings from norms alone (matrix counterexample); lower bounds on the box gap from moments of one loop; 'odd above even' for N >= 5 on one square; the stronger floor for a pair round a corner.
+- **Next.** Move the end of the range, or prove a ceiling of order lambda squared. A referee outside this group should read STRONGER_FLOOR.md first.

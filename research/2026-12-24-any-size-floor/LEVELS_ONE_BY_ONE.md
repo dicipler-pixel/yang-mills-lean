@@ -1,5 +1,7 @@
 # Every single energy level, one by one, for SU(2) and SU(3)
 
+> Referee check, 24 December: the bounds stand, given the imported polynomials. Read "(both the map and its inverse) stretch no length by more than θ^(−1/2)". Leave the vacuum out of both lists. The line joining this to THEOREM.md needs open boxes, or periodic cubes with even side at least 10. For the gap itself use [STRONGER_FLOOR.md](STRONGER_FLOOR.md) and [CEILING.md](CEILING.md), which are better.
+
 **Jeromie Beasley** — 24 December 2026
 
 **In plain words.** [LEVELS.md](LEVELS.md) bounds the *product* of the lowest n energies and leaves open whether each level obeys a bound by itself. On a shorter range of λ the answer is yes, from above and from below. The tool is the transport map of Daugherty, Ward and Ryan, fed with the sharper constants they proved for SU(2) and SU(3) but did not use there. Their level comparison starts at SU(3) and stops at λ = 0.05. This one includes SU(2) and carries SU(3) to λ = 0.1.

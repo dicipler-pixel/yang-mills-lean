@@ -1,5 +1,7 @@
 # What was known, and how this compares (version 2)
 
+> SUPERSEDED by [PRIOR_ART_v3.md](PRIOR_ART_v3.md): the table against Daugherty, Ward and Ryan compared different sets of states.
+
 **Jeromie Beasley** — 24 December 2026
 
 Version 1 missed earlier work and called the method different from what had been published. That was wrong. This version replaces it.

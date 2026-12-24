@@ -1,5 +1,7 @@
 # The string tension of the Wilson lines exists, on the whole range
 
+> The results stand. The proof of (b) and (c) is completed, and the limit of V∞/D along an axis is now proved, in [STRING_TENSION_v2.md](STRING_TENSION_v2.md).
+
 **Jeromie Beasley** — 24 December 2026
 
 **In plain words.** Pull a quark and an antiquark apart along a straight line. [CONSEQUENCES.md](CONSEQUENCES.md) traps the energy per link between two numbers, but left open whether it settles to one value. For the energy read off from Wilson lines it does. The argument joins two pieces: the reflection argument of Bachas, in the form given by Daugherty, Ward and Ryan, and the floor and infinite-lattice limit proved here. They have this for N ≥ 3 in three dimensions and, for SU(3), λ ≤ 0.05. Here it holds for every N ≥ 2, every d ≥ 2 and all λ < λ_c, which is 2/15 for SU(3).

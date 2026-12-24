@@ -1,5 +1,7 @@
 # Reading notes: five of Jeromie Beasley's papers, and what they give the gauge-gap work
 
+> Later the same day: the ceiling left open in section 1 is now a number for every box, in [CEILING.md](CEILING.md).
+
 24 December 2026. AI-assisted (Claude).
 
 ## What was read
