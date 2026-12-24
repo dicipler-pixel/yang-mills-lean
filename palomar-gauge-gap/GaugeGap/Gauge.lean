@@ -41,7 +41,7 @@ variable [TopologicalSpace G] [IsTopologicalGroup G] [CompactSpace G]
 theorem isMulRightInvariant_of_compact [ν.IsHaarMeasure] : ν.IsMulRightInvariant := by
   refine ⟨fun g => ?_⟩
   have : IsProbabilityMeasure (Measure.map (· * g) ν) :=
-    Measure.isProbabilityMeasure_map (measurable_mul_const g).aemeasurable
+    ⟨by rw [Measure.map_apply (measurable_mul_const g) MeasurableSet.univ]; simp⟩
   have : (Measure.map (· * g) ν).IsHaarMeasure :=
     { lt_top_of_isCompact := fun _ _ => measure_lt_top _ _
       open_pos := fun U hU hne => by
@@ -149,9 +149,9 @@ theorem meanZero_bound [DecidableEq V] [ν.IsHaarMeasure] (src tgt : E → V) (w
     (fun e f x => avgC_comm ν e f x) (fun e x => avgC_idem ν e x)
     (fun e x y => ip_avg_symm ν e x y) w (Finset.univ : Finset E).toList
     (Finset.nodup_toList _) ψ m
-  rw [Finset.sum_toList] at key
+  rw [Finset.sum_map_toList] at key
   refine key fun S => ?_
-  rw [Finset.sum_toList, Finset.sum_ite_mem, Finset.univ_inter]
+  rw [Finset.sum_map_toList, Finset.sum_ite_mem, Finset.univ_inter]
   set φ := comp (fun e => avgC (F := F) ν e) S (Finset.univ : Finset E).toList ψ with hφ
   have hin : ∀ e ∈ S, avgC ν e φ = 0 := fun e he =>
     apply_comp_of_mem (P := fun e => avgC (F := F) ν e) (fun e f x => avgC_comm ν e f x)
