@@ -16,21 +16,6 @@ namespace GaugeGap
 
 variable {V E : Type*}
 
-/-- Starting vertex of a dart: `(e, true)` runs from `src e` to `tgt e`. -/
-def dartStart (src tgt : E → V) (d : E × Bool) : V := if d.2 then src d.1 else tgt d.1
-
-/-- Final vertex of a dart. -/
-def dartEnd (src tgt : E → V) (d : E × Bool) : V := if d.2 then tgt d.1 else src d.1
-
-/-- `IsWalk src tgt u l v`: the darts in `l` can be traversed in order from `u` to `v`. -/
-def IsWalk (src tgt : E → V) : V → List (E × Bool) → V → Prop
-  | u, [], v => u = v
-  | u, d :: l, v => dartStart src tgt d = u ∧ IsWalk src tgt (dartEnd src tgt d) l v
-
-/-- A nonempty closed walk that uses each link at most once. -/
-def IsClosedTrail (src tgt : E → V) (l : List (E × Bool)) : Prop :=
-  l ≠ [] ∧ (l.map Prod.fst).Nodup ∧ ∃ u, IsWalk src tgt u l u
-
 variable {src tgt : E → V}
 
 theorem isWalk_append {l₁ l₂ : List (E × Bool)} :

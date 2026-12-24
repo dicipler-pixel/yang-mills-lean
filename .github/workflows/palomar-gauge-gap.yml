@@ -38,5 +38,12 @@ jobs:
           set +e
           lake build 2>&1 | tee build.log
           s=${PIPESTATUS[0]}
-          echo "===MANIFEST"; cat lake-manifest.json
           exit $s
+      - name: No sorry outside the statement file
+        run: |
+          ! grep -rnE "\\b(sorry|admit|native_decide|axiom)\\b" --include=*.lean GaugeGap Solution.lean
+      - name: Compare Solution with Challenge
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq bubblewrap
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          bash scripts/compare.sh

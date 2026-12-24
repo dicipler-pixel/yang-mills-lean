@@ -1,6 +1,6 @@
 name = "GaugeGap"
 version = "0.1.0"
-defaultTargets = ["GaugeGap"]
+defaultTargets = ["GaugeGap", "Challenge", "Solution", "Checks"]
 
 [leanOptions]
 autoImplicit = false
@@ -13,3 +13,12 @@ rev = "v4.37.1"
 [[lean_lib]]
 name = "GaugeGap"
 globs = ["GaugeGap.+"]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Checks"

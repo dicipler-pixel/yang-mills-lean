@@ -1,6 +1,7 @@
 module
 
 public import Mathlib
+public import GaugeGap.Defs
 public import GaugeGap.Projections
 public import GaugeGap.Averaging
 
@@ -18,14 +19,6 @@ open MeasureTheory Function
 namespace GaugeGap
 
 variable {G V E F : Type*} [Group G]
-
-/-- The gauge action: `(g • U) e = g (src e) * U e * (g (tgt e))⁻¹`. -/
-def gaugeAct (src tgt : E → V) (g : V → G) (U : E → G) : E → G :=
-  fun e => g (src e) * U e * (g (tgt e))⁻¹
-
-/-- `ψ` is unchanged by every gauge transformation. -/
-def IsGaugeInvariant (src tgt : E → V) (ψ : (E → G) → F) : Prop :=
-  ∀ (g : V → G) (U : E → G), ψ (gaugeAct src tgt g U) = ψ U
 
 /-- No vertex meets `S` exactly once; a loop counts twice. -/
 def Leafless [DecidableEq V] (src tgt : E → V) (S : Finset E) : Prop :=

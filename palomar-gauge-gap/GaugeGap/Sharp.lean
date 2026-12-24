@@ -172,7 +172,7 @@ theorem integral_hol_update [ν.IsHaarMeasure] {f : G → ℂ} (h0 : ∫ x, f x 
 /-- **The optimal constants.** For nonnegative link weights, `m` is admissible in the
 gauge-invariant Efron–Stein inequality exactly when `m` is at most the weight of every closed
 trail. -/
-theorem gauge_gap_iff [ν.IsHaarMeasure] [T2Space G] [Nontrivial G] (src tgt : E → V) (w : E → ℝ)
+theorem optimal_constant_iff [ν.IsHaarMeasure] [T2Space G] [Nontrivial G] (src tgt : E → V) (w : E → ℝ)
     (hw : ∀ e, 0 ≤ w e) (m : ℝ) :
     (∀ ψ : (E → G) → ℂ, Continuous ψ → IsGaugeInvariant src tgt ψ →
       m * ∫ U, ‖ψ U - ∫ W, ψ W ∂(Measure.pi fun _ : E => ν)‖ ^ 2 ∂(Measure.pi fun _ : E => ν)
