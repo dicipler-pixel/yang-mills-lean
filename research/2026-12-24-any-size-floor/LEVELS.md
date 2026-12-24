@@ -50,3 +50,5 @@ Together: on Λ, G⊗…⊗G has norm at most 1/(sⁿc_1⋯c_n).
 - **Not proved:** E_k ≥ s c_k for each k ≥ 2. It does not follow from the bound on A alone. Take C = diag(1, 5/2), s = 1/2 and A with rows (0, 1/100), (−1/2, 49/100). The columns of A have ℓ¹-norm 1/2. Yet (1 − A)C has the eigenvalues 1.0575 and 1.2175, and s c_2 = 1.25.
 - **In a small box it is automatic.** The plaquette term is ≥ 0, so min–max gives E_k ≥ c_k − E_0, with E_0 ≤ λN·(number of faces). This already gives E_k ≥ s c_k whenever c_k ≥ E_0/(1 − s). The Theorem adds something in large boxes, where E_0 grows with the volume and s does not.
 - At λ = λ_c the statement is empty (s = 0). For U(1) use the constants given in THEOREM.md. Fixed spacing and strong coupling only.
+
+**Added later the same day.** One-by-one bounds for SU(2) and SU(3) on a shorter range: [LEVELS_ONE_BY_ONE.md](LEVELS_ONE_BY_ONE.md).

@@ -1,3 +1,5 @@
+> **SUPERSEDED by [PRIOR_ART_v2.md](PRIOR_ART_v2.md).** This version missed Umeno's work of November 2026 and wrongly called the method different from all published ones. Kept as it was.
+
 # What was known, and how this compares
 
 **Jeromie Beasley** — 24 December 2026

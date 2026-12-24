@@ -54,14 +54,18 @@ Proofs in [CONSEQUENCES.md](CONSEQUENCES.md).
 No person has refereed this yet.
 
 ## Related work
-A gap and confinement at strong coupling, uniform in the volume, were already proved by others. Daugherty, Ward and Ryan (19 December 2026) have the closest results. The range and the floor here are larger for SU(2), SU(3) and SU(4); theirs reaches further from SU(5) on and at large N. Details and sources: [PRIOR_ART.md](PRIOR_ART.md).
+A gap and confinement at strong coupling, uniform in the volume, were already proved by others. The equation for the logarithm of the vacuum, its trace norm and the quadratic majorant were published by Umeno on 6 November 2026 for SU(3); this work reached them later and independently, and credits him. Daugherty, Ward and Ryan (19 December 2026) have the closest results by a different method. The range and the floor here are larger for SU(2), SU(3) and SU(4); theirs reaches further from SU(5) on and at large N. Details and sources: [PRIOR_ART_v2.md](PRIOR_ART_v2.md).
+
+Two later additions build on Daugherty, Ward and Ryan: every single level for SU(2) and SU(3) ([LEVELS_ONE_BY_ONE.md](LEVELS_ONE_BY_ONE.md)), and the existence of a string tension for all λ < λ_c ([STRING_TENSION.md](STRING_TENSION.md)).
 
 ## Limits
 Fixed lattice spacing and strong coupling only: for SU(3), g² ≥ 5.48, or 5.28 in the extended version. The continuum limit is at g² → 0, far outside this range. Periodic boxes are covered when all sides are the same even number, at least 4. A ceiling for flux wound round a periodic box is not proved for SU(N).
 
 ## Files
 - `THEOREM.md`, `THEOREM_EXTENDED.md`, `CONSEQUENCES.md`, `LEVELS.md` — statements and proofs
-- `PRIOR_ART.md` — comparison with published work
+- `PRIOR_ART_v2.md` — comparison with published work (`PRIOR_ART.md` is the superseded first version)
+- `LEVELS_ONE_BY_ONE.md`, `STRING_TENSION.md` — two additions
+- `READING_DAUGHERTY_WARD_RYAN.md` — reading notes
 - `LEDGER.md` — what failed on the way, and what was changed
 - `checks/` — programs in exact fractions and small-lattice tests
 - `lean/` — `FloorCore.lean`, `MasterCore.lean`, false controls, `check.sh`

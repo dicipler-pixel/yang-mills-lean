@@ -143,3 +143,5 @@ A first run of the torus count gave 45 at x = 0.2. That was the iterative eigenv
 The true decay is far faster than the bounds, so the constants are safe but loose. The infinite-volume statements are proved on paper only.
 
 **Limits.** Fixed spacing, strong coupling. Everything rests on the master theorem, including its Label Lemma.
+
+**Added later the same day.** The string tension of the Wilson lines exists for all λ < λ_c: [STRING_TENSION.md](STRING_TENSION.md). The limit of V_∞/D itself is still open.

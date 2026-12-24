@@ -13,3 +13,8 @@
 | First static-charge test on one SU(2) square | failed its own calibration (loop operator 39.6, allowed 2); rebuilt with squared recoupling factors |
 | Gap test "floor with the factor set to 1 must fail" | uninformative for SU(2), whose gap rises with λ; a static-charge control was added |
 | Every single level at least s times its electric value | open. The product version is proved. One by one it does not follow from the norm bound alone (explicit 2 by 2 example in LEVELS.md) |
+
+## Added after reading Daugherty, Ward and Ryan in full
+- **Wrong claim corrected.** The first prior-art file said the method was different from all published work. Umeno's paper of 6 November 2026 has the vacuum equation, the trace norm and the majorant. Found through the reference list of Daugherty, Ward and Ryan.
+- **Open item partly closed.** One-by-one bounds on levels: proved for SU(2) up to λ = 0.042 and SU(3) up to 0.1018, using their certified constants. Open beyond that.
+- **Open item partly closed.** A string tension exists for the Wilson-line potential on the whole range. Open for the lowest energy of the sector.
