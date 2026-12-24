@@ -1,5 +1,7 @@
 # A floor under every energy, for a lattice box of any size
 
+> Best floor and ceiling so far, three dimensions: [COMBINED_WINDOW.md](COMBINED_WINDOW.md).
+
 > Added 24 December, evening: [STRONGER_FLOOR.md](STRONGER_FLOOR.md), [CEILING.md](CEILING.md), [ODD_AND_EVEN.md](ODD_AND_EVEN.md), [STRING_TENSION_v2.md](STRING_TENSION_v2.md), [MOMENT_LADDER.md](MOMENT_LADDER.md), [PRIOR_ART_v3.md](PRIOR_ART_v3.md).
 
 **Jeromie Beasley** — 24 December 2026

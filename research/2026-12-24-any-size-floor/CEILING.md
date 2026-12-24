@@ -1,5 +1,7 @@
 # A ceiling on the mass gap that does not depend on the box
 
+> The one-parameter maximum of Theorem 2 is now bounded at every point, not only on a grid, for every printed SU(2) value: [COMBINED_WINDOW.md](COMBINED_WINDOW.md).
+
 **Jeromie Beasley** — 24 December 2026. AI-assisted: proof and referee check by Claude agents. An independent derivation prepared with ChatGPT (in the author's research continuation of the same day) uses the same step, integration by parts on one link, and gives the weaker form 4C_F(a + sqrt(1+a^2))^2 with a = theta/C_F. Everything here is conditional on THEOREM.md. Prior art was not searched.
 
 **In plain words.** THEOREM.md gives a floor under the first neutral energy. Here is a ceiling over it, for every box, on the whole range of the floor, including its end point. A second, much weaker ceiling holds at every coupling. Fixed lattice spacing; not the continuum.

@@ -1,5 +1,7 @@
 # A stronger floor on the whole range
 
+> For SU(2) and SU(3) in three dimensions a better floor, on the longer range, is in [COMBINED_WINDOW.md](COMBINED_WINDOW.md).
+
 **Jeromie Beasley** — 24 December 2026. AI-assisted: found by one Claude agent, strengthened by a second that was sent to break it, checked line by line by a third reading. Conditional on THEOREM.md. Prior art not searched.
 
 **In plain words.** THEOREM.md lets the vacuum pull every state down by the same worst-case amount. But a single loop of four links cannot be pulled down at first order: a neighbouring face always makes a longer loop, and longer loops cost more. Counting that once, and not twice, raises the floor for every coupling below the end of the range. The end of the range itself does not move.

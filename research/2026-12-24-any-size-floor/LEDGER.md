@@ -32,3 +32,11 @@
 - **Repaired.** Unfair comparison table; an overreach in the levels file; four lines in the string proof; a missing condition and four roundings in the moment ladder.
 - **Set aside.** Comparison with the uniform measure as a ceiling (218 and 8037 at the end of the range); 4C_F(2-s) for all couplings from norms alone (matrix counterexample); lower bounds on the box gap from moments of one loop; 'odd above even' for N >= 5 on one square; the stronger floor for a pair round a corner.
 - **Next.** Move the end of the range, or prove a ceiling of order lambda squared. A referee outside this group should read STRONGER_FLOOR.md first.
+
+## 24 December 2026, later: the two floors combined
+
+- **In.** Proposal to feed the split of single loops with the extended majorant; a bound for the SU(2) ceiling between grid points. Both from the author's ChatGPT session.
+- **Out.** Both hold after rederivation. SU(3) at 0.1: window 3.225 to 7.465. SU(2) ceilings proved for every tent centre with interval arithmetic.
+- **Learned.** From these inputs the formula is the best possible; an explicit 2 x 2 matrix reaches it.
+- **Not moved.** The end of the range: 0.1435416 for SU(3), 0.099747 for SU(2).
+- **Next.** Measure how much of the second order returns a single loop to a single loop.
