@@ -1,0 +1,7 @@
+lossy kappa=0.6667: median loss 0.25564  exact 0.25615  median offset from whole tooth 0.0081  (largest single loss 0.26)
+lossy kappa=1.5000: median loss 0.25599  exact 0.25615  median offset from whole tooth 0.4809  (largest single loss 115.76)
+lossy kappa=0.3000: median loss 0.09850  exact 0.09852  median offset from whole tooth 0.0010  (largest single loss 0.10)
+lossy kappa=3.0000: median loss 0.11032  exact 0.11032  median offset from whole tooth 0.4880  (largest single loss 347.28)
+springy kappa=0.5: median shift 0.14751  (d/pi) arctan kappa = 0.14758
+springy kappa=2.0: median shift 0.35230  (d/pi) arctan kappa = 0.35242
+kappa=1 is the match: tan(pi E/d) = -i has no finite solution (the loss runs off to infinity)

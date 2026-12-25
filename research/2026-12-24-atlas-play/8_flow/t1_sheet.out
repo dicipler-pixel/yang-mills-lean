@@ -1,0 +1,38 @@
+SHEET L x L, doors sz, sx. floor(lin)=L^2(1-cos pi/L)
+1 E-min 2.000000 lin 2.000000 flux/2pi 0.000000 L^2(2pi-E) 4.2832 E-/budget 0.25000 [np.float64(2.0), np.float64(2.0), np.float64(2.0), np.float64(2.0)]
+2 E-min 4.000000 lin 4.000000 flux/2pi -0.500000 L^2(2pi-E) 9.1327 E-/budget 0.12500 [np.float64(4.0), np.float64(4.0), np.float64(4.0), np.float64(4.0)]
+3 E-min 5.398048 lin 4.500000 flux/2pi -0.500000 L^2(2pi-E) 7.9662 E-/budget 0.07497 [np.float64(5.39805), np.float64(5.39805), np.float64(5.39805), np.float64(5.39805)]
+4 E-min 5.868676 lin 4.686292 flux/2pi 0.500000 L^2(2pi-E) 6.6322 E-/budget 0.04585 [np.float64(5.86868), np.float64(5.86868), np.float64(5.86868), np.float64(5.86868)]
+6 E-min 6.104337 lin 4.823085 flux/2pi -0.500000 L^2(2pi-E) 6.4385 E-/budget 0.02120 [np.float64(6.10434), np.float64(6.10434), np.float64(6.10434), np.float64(6.10434)]
+8 E-min 6.182865 lin 4.871710 flux/2pi 0.500000 L^2(2pi-E) 6.4205 E-/budget 0.01208 [np.float64(6.18286), np.float64(6.18286), np.float64(6.18286), np.float64(6.18286)]
+12 E-min 6.238660 lin 4.906681 flux/2pi -0.500000 L^2(2pi-E) 6.4117 E-/budget 0.00542 [np.float64(6.23866), np.float64(6.23866), np.float64(6.23866), np.float64(6.23866)]
+16 E-min 6.258149 lin 4.918968 flux/2pi 0.500000 L^2(2pi-E) 6.4092 E-/budget 0.00306 [np.float64(6.25815), np.float64(6.25815), np.float64(6.25815), np.float64(6.25815)]
+24 E-min 6.272061 lin 4.927760 flux/2pi 0.500000 L^2(2pi-E) 6.4076 E-/budget 0.00136 [np.float64(6.27206), np.float64(6.27206), np.float64(6.27206), np.float64(6.27206)]
+controls: one twisted door only / none
+4 [np.float64(-0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)] [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)]
+8 [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)] [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)]
+12 [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)] [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)]
+SHAPES a x b
+4 8 E- 5.951942 lin 2.4359 [np.float64(5.95194), np.float64(5.95194), np.float64(5.95194)]
+4 16 E- 5.952294 lin 1.2297 [np.float64(5.95229), np.float64(5.95229), np.float64(5.95229)]
+4 32 E- 5.952294 lin 0.6164 [np.float64(5.95229), np.float64(5.95229), np.float64(5.95229)]
+8 16 E- 6.202223 lin 2.4595 [np.float64(6.20222), np.float64(6.20222), np.float64(6.20222)]
+8 32 E- 6.202304 lin 1.2327 [np.float64(6.2023), np.float64(6.2023), np.float64(6.2023)]
+8 64 E- 6.202303 lin 0.6167 [np.float64(6.2023), np.float64(6.2023), np.float64(6.2023)]
+12 24 E- 6.247240 lin 2.4639 [np.float64(6.24724), np.float64(6.24724), np.float64(6.24724)]
+OPPOSITE BOOK, E+ min by parity (floor is reached by mirrors: E+ = 2 per edge)
+4 4 E+ excess turning doors 5.868676  plain doors 0.000000
+8 8 E+ excess turning doors 6.182865  plain doors 0.000000
+12 12 E+ excess turning doors 6.238660  plain doors 0.000000
+3 3 E+ excess turning doors 0.000000  plain doors 9.000000
+5 5 E+ excess turning doors 0.000000  plain doors 9.549150
+9 9 E+ excess turning doors 0.000000  plain doors 9.769795
+4 5 E+ excess turning doors 0.000000  plain doors 3.819660
+8 9 E+ excess turning doors 0.000000  plain doors 4.342131
+5 8 E+ excess turning doors 0.000000  plain doors 7.639320
+SOLID L^3 with two turning doors; and all three (sz,sx,sy)
+2 two 8.00000 three 16.00000
+3 two 16.19414 three 28.85428
+4 two 23.47470 three 40.92028
+6 two 36.62602 three 63.33101
+8 two 49.46292 three 93.18696

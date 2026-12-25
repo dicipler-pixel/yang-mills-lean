@@ -1,0 +1,13 @@
+S3 k=4 three-cycle cost 1/4  h = 3/2 1.5
+S3 k=4 three-cycle cost 1/2  h = 3/2 1.5
+S3 k=4 three-cycle cost 3/4  h = 7/5 1.4
+S3 k=4 three-cycle cost 8/9  h = 34/25 1.36
+S3 k=4 three-cycle cost 1  h = 4/3 1.3333333333333333
+S3 k=4 three-cycle cost 3/2  h = 4/3 1.3333333333333333
+S3 k=4 three-cycle cost 2  h = 4/3 1.3333333333333333
+S3 k=4 three-cycle cost 5  h = 4/3 1.3333333333333333
+phase gauge k=3 h=1.33333333 N=1
+phase gauge k=4 h=1.99999999 N=2
+phase gauge k=5 h=2.26766108 N=5
+phase gauge k=6 h=2.41202266 N=10
+conference k=6 2.4120226591665967 2.4120226591665967

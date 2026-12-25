@@ -1,0 +1,13 @@
+ruler T-3 with the hand read off the word: ladders 3258 failures 0
+zero hand is not only T=3: T=(1,6)? 1  (2,4): 0  trace 6  (2,2,5): 0  (4,): 1 T=6 twice 6
+ruler T-2 worst relative miss 1.3133282714970151e-14
+layers equal : worst |mean ln|M11 poly|^2| 3.55e-15, smallest root size 1.0015 (all must be >1)
+layers unequal 1..4 : worst |mean ln|M11 poly|^2| 1.13e-08, smallest root size 1.0006 (all must be >1)
+shell ledger 0.936745389881398 closed 0.936745389881398
+shell needle s 0.5 [np.float64(4.229124), np.float64(4.229162)] formula 4.229163
+shell needle s 2.0 [np.float64(10.093641), np.float64(10.093955)] formula 10.093958
+shell needle s 7.0 [np.float64(225.845936), np.float64(225.988624)] formula 225.990403
+out and back g 0.5 n 6 T(0)=1.000000000000 half width/z^-n = 1.002765  2g=1.00
+out and back g 0.5 n 10 T(0)=1.000000000001 half width/z^-n = 1.000034  2g=1.00
+out and back g 0.8 n 6 T(0)=1.000000000022 half width/z^-n = 1.600006  2g=1.60
+out and back g 0.8 n 10 T(0)=1.000000075563 half width/z^-n = 1.600000  2g=1.60

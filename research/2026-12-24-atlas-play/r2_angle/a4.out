@@ -1,0 +1,21 @@
+H=0.90 e=1e-02 length 2^15 x 512 pairs: angle 47.315 +- 0.040 need 47.368
+H=0.90 e=1e-02 length 2^18 x 64 pairs: angle 47.338 +- 0.069 need 47.368
+H=0.90 e=1e-02 length 2^21 x 8 pairs: angle 47.590 +- 0.026 need 47.368
+H=0.90 e=1e-04 length 2^15 x 512 pairs: angle 47.313 +- 0.082 need 47.368
+H=0.90 e=1e-04 length 2^18 x 64 pairs: angle 47.306 +- 0.131 need 47.368
+H=0.90 e=1e-04 length 2^21 x 8 pairs: angle 47.311 +- 0.167 need 47.368
+   imaginary e: exponents [0.5349 0.5267] need 0.5263
+H=0.97 e=1e-02 length 2^15 x 512 pairs: angle 45.786 +- 0.035 need 45.685
+H=0.97 e=1e-02 length 2^18 x 64 pairs: angle 45.644 +- 0.084 need 45.685
+H=0.97 e=1e-02 length 2^21 x 8 pairs: angle 45.584 +- 0.208 need 45.685
+H=0.97 e=1e-04 length 2^15 x 512 pairs: angle 45.725 +- 0.058 need 45.685
+H=0.97 e=1e-04 length 2^18 x 64 pairs: angle 45.805 +- 0.111 need 45.685
+H=0.97 e=1e-04 length 2^21 x 8 pairs: angle 45.556 +- 0.175 need 45.685
+   imaginary e: exponents [0.4721 0.5912] need 0.5076
+H=0.10 e=1e-02 length 2^15 x 512 pairs: angle 81.540 +- 0.047 need 81.818
+H=0.10 e=1e-02 length 2^18 x 64 pairs: angle 81.660 +- 0.041 need 81.818
+H=0.10 e=1e-02 length 2^21 x 8 pairs: angle 81.683 +- 0.040 need 81.818
+H=0.10 e=1e-04 length 2^15 x 512 pairs: angle 75.002 +- 0.537 need 81.818
+H=0.10 e=1e-04 length 2^18 x 64 pairs: angle 81.533 +- 0.342 need 81.818
+H=0.10 e=1e-04 length 2^21 x 8 pairs: angle 81.819 +- 0.261 need 81.818
+   imaginary e: exponents [0.9076 0.9053] need 0.9091

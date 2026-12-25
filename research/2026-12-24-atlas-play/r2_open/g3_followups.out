@@ -1,0 +1,13 @@
+[1] periodic patterns that pass (|trace| < 2) at k = fr * wall
+  fr=0.3: 22 passing patterns up to period 6; shortest: ['+-', '++-', '+-+', '+--', '++--', '+-+-']
+  fr=0.5: 18 passing patterns up to period 6; shortest: ['+-', '++-', '+-+', '+--', '+++-', '++-+']
+  fr=0.9: 8 passing patterns up to period 6; shortest: ['+-', '+-+-', '++-+-', '+-++-', '+-+-+', '+-+--']
+  fr=1.2: 6 passing patterns up to period 6; shortest: ['+', '++', '+++', '++++', '+++++', '++++++']
+
+[2] majority helper: keeps D = ups - downs seen so far; goes down until ups lead by 10, then up for good: one valley at most, never a hill
+  p=0.05 forward: price 0.0529 (min(p,1-p) = 0.05); least slowest 1.0000 wall
+  p=0.05 backward: price 0.0524 (min(p,1-p) = 0.05); least slowest 1.0000 wall
+  p=0.5 forward: price 0.4997 (min(p,1-p) = 0.50); least slowest 1.0000 wall
+  p=0.5 backward: price 0.5046 (min(p,1-p) = 0.50); least slowest 1.0000 wall
+  p=0.95 forward: price 0.0529 (min(p,1-p) = 0.05); least slowest 1.0000 wall
+  p=0.95 backward: price 0.0497 (min(p,1-p) = 0.05); least slowest 1.0000 wall

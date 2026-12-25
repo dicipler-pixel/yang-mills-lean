@@ -1,0 +1,58 @@
+q = 5.0  Gamma = 0.6666666666666666  wall arcsin Gamma = 0.7297276562269663
+cos(wall) = 0.7453559924999299  2 sqrt q/(q+1) = 0.7453559924999299
+node return Gamma^2 = 0.4444444444444444  4/9 = 0.4444444444444444
+bond identity: kept-sign bond^2 = hill bond * valley bond: 0.1388888888888889 0.1388888888888889
+
+[A] all up, Dirichlet both ends
+N=   10 slowest=0.773938 formula arccos(2a cos(pi/(N+1)))=0.773938 (k-wall)N^2=4.421
+N=   40 slowest=0.733002 formula arccos(2a cos(pi/(N+1)))=0.733002 (k-wall)N^2=5.239
+N=  160 slowest=0.729940 formula arccos(2a cos(pi/(N+1)))=0.729940 (k-wall)N^2=5.448
+N=  640 slowest=0.729741 formula arccos(2a cos(pi/(N+1)))=0.729741 (k-wall)N^2=5.500
+N= 2560 slowest=0.729728 formula arccos(2a cos(pi/(N+1)))=0.729728 (k-wall)N^2=5.513
+shooting check N=40: first root 0.7330022019472123  Jacobi 0.7330022019472225
+
+[B] defects in the middle of an all-up row (depth-free values)
+one face taken out (s=0)       0.5880 0.5880 0.5880
+two taken out                  0.4394 0.4394 0.4394
+three taken out                0.3458 0.3458 0.3458
+one turned over                0.3313 0.3313 0.3313
+two turned over                0.1376 0.1376 0.1376
+three turned over              0.0602 0.0602 0.0602
+two turned over, apart by 5    0.3225 0.3225 0.3225
+one turned over N=30, Jacobi 0.3313289921609159  shooting check: 0.33132899216091577
+ratio two/three turned over vs sqrt q: 2.4070859844720305 2.288285751233027 2.23606797749979
+hill (up then down) N=40: 1.054e-07   valley (down then up): 0.741247
+hill (up then down) N=80: 0.000e+00   valley (down then up): 0.732878
+hill (up then down) N=160: 0.000e+00   valley (down then up): 0.730552
+alternating N=40: 0.05617
+alternating N=160: 0.01448
+alternating N=640: 0.00365
+
+[C] quarter turn: alternating row vs all-up row, spectra (EXACT claim cos^2 k_alt = sin^2 k_up)
+max |lambda_alt^2 + lambda_up^2 - 1| over matched pairs: 0.44754699271524145
+
+[D] random signs, fraction p up; median slowest swing; fit exponent vs predicted ln q/(2 ln(p/(1-p)))
+p=0.95: medians 0.331 0.297 0.212 0.138 0.137 0.126  slope -0.313  pred(max drop) -0.273  pred(longest run) -0.269
+      corr(log k, max drop) = -0.912   corr(log k, longest down run) = -0.899  (N=800)
+p=0.9: medians 0.212 0.138 0.128 0.098 0.060 0.056  slope -0.389  pred(max drop) -0.366  pred(longest run) -0.349
+      corr(log k, max drop) = -0.949   corr(log k, longest down run) = -0.890  (N=800)
+p=0.8: medians 0.099 0.068 0.044 0.027 0.019 0.014  slope -0.578  pred(max drop) -0.580  pred(longest run) -0.500
+      corr(log k, max drop) = -0.950   corr(log k, longest down run) = -0.765  (N=800)
+p=0.65: medians 0.037 0.013 0.005 0.002 0.001 0.000  slope -1.303  pred(max drop) -1.300  pred(longest run) -0.767
+      corr(log k, max drop) = -0.959   corr(log k, longest down run) = -0.513  (N=800)
+
+[E] swing onto the endless tree: still part and rungs (toy 1)
+L=1: L/(L+1/(q-1))^2 = 0.640000
+L=2: L/(L+1/(q-1))^2 = 0.395062
+L=3: L/(L+1/(q-1))^2 = 0.284024
+L=5: L/(L+1/(q-1))^2 = 0.181406
+  16/25 = 0.64  32/81 = 0.3950617283950617
+L=1 swing + 60 tree nodes: eigenvalues above the band edge: 0  top: []
+L=2 swing + 60 tree nodes: eigenvalues above the band edge: 0  top: []
+L=3 swing + 60 tree nodes: eigenvalues above the band edge: 1  top: [0.76083]
+L=5 swing + 60 tree nodes: eigenvalues above the band edge: 1  top: [0.878302]
+L=10 swing + 60 tree nodes: eigenvalues above the band edge: 2  top: [0.961352 0.849903]
+L=40 swing + 60 tree nodes: eigenvalues above the band edge: 9  top: [0.997101 0.988424 0.974023 0.953991]
+long swing L=40, light on middle node: kept share 0.4798   (2/pi) arcsin Gamma = 0.4646
+long swing L=160, light on middle node: kept share 0.4700   (2/pi) arcsin Gamma = 0.4646
+long swing L=640, light on middle node: kept share 0.4674   (2/pi) arcsin Gamma = 0.4646

@@ -1,0 +1,62 @@
+[toy 2] lateness at seam j: 2 d(arg alpha)/d(th_j) against T (cosh tau_L + cosh tau_R)/2
+  by hand: d arg alpha/d th = (|A11|^2|B11|^2 - |A12|^2|B21|^2)/(2|alpha|^2) = (T/2)(cosh tau_A + cosh tau_B)/2
+  300 random chains, worst relative miss 6.76e-09
+
+[toy 2] one seam between walls A and A
+  A=2.0: plain average T 0.265802, sech A = 0.265802
+    4 bits (seam known to one bin of 16): average T 0.9608, gain 3.6
+    8 bits (seam known to one bin of 256): average T 0.9998, gain 3.8
+    current / lateness at four seam angles: [0.26580223 0.26580223 0.26580223 0.26580223]  sech A = 0.26580223
+  A=8.0: plain average T 0.000671, sech A = 0.000671
+    4 bits (seam known to one bin of 16): average T 0.0107, gain 15.9
+    8 bits (seam known to one bin of 256): average T 0.1598, gain 238.3
+    current / lateness at four seam angles: [0.00067093 0.00067093 0.00067093 0.00067093]  sech A = 0.00067093
+
+[toy 2] many seams, total offset 20, equal pieces, T = 1 (closed walk): least lateness
+  N=  2: least lateness found   11013.23  empty road   1  extra 11012.233  floor (N-1)+L^2/(8(N-1)) = 51.000  L^2/8N = 25.000
+  N=  3: least lateness found     785.77  empty road   2  extra   783.773  floor (N-1)+L^2/(8(N-1)) = 27.000  L^2/8N = 16.667
+  N=  4: least lateness found     149.42  empty road   3  extra   146.420  floor (N-1)+L^2/(8(N-1)) = 19.667  L^2/8N = 12.500
+  N=  6: least lateness found      35.89  empty road   5  extra    30.886  floor (N-1)+L^2/(8(N-1)) = 15.000  L^2/8N = 8.333
+  N= 10: least lateness found      18.26  empty road   9  extra     9.262  floor (N-1)+L^2/(8(N-1)) = 14.556  L^2/8N = 5.000
+  N= 40: least lateness found      40.42  empty road  39  extra     1.417  floor (N-1)+L^2/(8(N-1)) = 40.282  L^2/8N = 1.250
+  floor proof: cosh d >= 1 + d^2/2, and each step <= d_prev + d_next, so sum d >= L/2 and sum d^2 >= L^2/(4(N-1))
+
+[toy 3] threshold for one and two bits
+  a=0.5: inward-half drift -0.2479456564   2 ln cosh(a/2) - (4/pi) Ti2(tanh(a/2)) = -0.2479456564
+  a=1.5: inward-half drift -0.2603054401   2 ln cosh(a/2) - (4/pi) Ti2(tanh(a/2)) = -0.2603054401
+  a=2.5: inward-half drift 0.2611833075   2 ln cosh(a/2) - (4/pi) Ti2(tanh(a/2)) = 0.2611833075
+  1 bit(s): threshold a* = 2.0904
+  2 bit(s): threshold a* = 3.6915   step from previous 1.6011  (2 ln 2 = 1.3863)
+  3 bit(s): threshold a* = 5.1699   step from previous 1.4784  (2 ln 2 = 1.3863)
+  4 bit(s): threshold a* = 6.5997   step from previous 1.4298  (2 ln 2 = 1.3863)
+  5 bit(s): threshold a* = 8.0073   step from previous 1.4076  (2 ln 2 = 1.3863)
+
+[toy 3] simulation, Poincare disk, fresh random angle each seam, helper keeps the running Gamma and one bit
+  a=1, helper: seams    10 mean T 0.8042  mean offset 0.908
+  a=1, helper: seams   100 mean T 0.7993  mean offset 0.924
+  a=1, helper: seams  1000 mean T 0.8008  mean offset 0.921
+  a=1, helper: seams  4000 mean T 0.8034  mean offset 0.911
+  a=3, helper: seams    10 mean T 2.58e-02  mean offset (capped by double precision near the rim) 9.48
+  a=3, helper: seams   100 mean T 4.79e-13  mean offset (capped by double precision near the rim) 36.21
+  a=3, helper: seams  1000 mean T 3.12e-12  mean offset (capped by double precision near the rim) 36.38
+  a=3, helper: seams  4000 mean T 3.98e-13  mean offset (capped by double precision near the rim) 36.29
+  a=1 no memory: drift 2 ln cosh(1/2) per seam = 0.24023, times 4000 = 960.9
+  a=3 helper drift per seam (far out) = 0.6411, times 4000 = 2565
+
+[toy 1] nested words: reversing one level keeps the offset; counts of sizes
+  |alpha| base 11.596446720347  inner reversed 11.596446720347  outer reversed 11.596446720347
+  echo phase arg(beta): -2.130988 0.154639 1.162461
+  N= 2: distinct sizes      2   classes under flip+reversal      2   extra coincidences 0
+  N= 3: distinct sizes      3   classes under flip+reversal      3   extra coincidences 0
+  N= 4: distinct sizes      6   classes under flip+reversal      6   extra coincidences 0
+  N= 5: distinct sizes     10   classes under flip+reversal     10   extra coincidences 0
+  N= 6: distinct sizes     20   classes under flip+reversal     20   extra coincidences 0
+  N= 7: distinct sizes     36   classes under flip+reversal     36   extra coincidences 0
+  N= 8: distinct sizes     72   classes under flip+reversal     72   extra coincidences 0
+  N= 9: distinct sizes    135   classes under flip+reversal    136   extra coincidences 1
+  N=10: distinct sizes    272   classes under flip+reversal    272   extra coincidences 0
+  N=11: distinct sizes    528   classes under flip+reversal    528   extra coincidences 0
+  N=12: distinct sizes   1052   classes under flip+reversal   1056   extra coincidences 4
+  N=13: distinct sizes   2080   classes under flip+reversal   2080   extra coincidences 0
+  N=14: distinct sizes   4160   classes under flip+reversal   4160   extra coincidences 0
+  N=18: distinct sizes  65770

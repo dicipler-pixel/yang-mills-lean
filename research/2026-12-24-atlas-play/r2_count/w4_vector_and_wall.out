@@ -1,0 +1,19 @@
+A: r analytic inside, n r - Gamma r analytic outside. size of the forbidden Fourier part over the allowed part
+  v=0.5 M=(0.4 + 0.27j) eps=(-16.47624 - 1.5049949j) negative part 5.16e-30  C r-nu r 8.85e-32  miss from ladder 5.58e-25
+  v=0.5 M=(0.4 + 0.27j) eps=(-7.7480327 - 0.48312122j) negative part 1.05e-28  C r-nu r 4.18e-31  miss from ladder 4.56e-27
+  v=0.5 M=(0.4 + 0.27j) eps=(0.98017503 + 0.53875249j) negative part 5.32e-27  C r-nu r 2.46e-30  miss from ladder 1.16e-26
+  v=0.5 M=(0.4 + 0.27j) eps=(9.7083827 + 1.5606262j) negative part 1.83e-28  C r-nu r 3.93e-31  miss from ladder 2.16e-26
+  v=0.5 M=(0.4 + 0.27j) eps=(18.43659 + 2.5824999j) negative part 6.75e-30  C r-nu r 8.85e-32  miss from ladder 2.24e-24
+  v=0.35 M=(0.25 + 0.3j) eps=(-18.560453 - 0.85624915j) negative part 4.25e-30  C r-nu r 2.71e-31  miss from ladder 1.64e-23
+  v=0.35 M=(0.25 + 0.3j) eps=(-8.9878337 - 0.11067774j) negative part 1.18e-28  C r-nu r 4.34e-31  miss from ladder 1.24e-26
+  v=0.35 M=(0.25 + 0.3j) eps=(0.58478538 + 0.63489368j) negative part 7.56e-27  C r-nu r 3.0e-30  miss from ladder 1.5e-26
+  v=0.35 M=(0.25 + 0.3j) eps=(10.157405 + 1.3804651j) negative part 1.63e-28  C r-nu r 6.4e-32  miss from ladder 2.61e-26
+  v=0.35 M=(0.25 + 0.3j) eps=(19.730024 + 2.1260365j) negative part 4.34e-30  C r-nu r 5.38e-31  miss from ladder 9.3e-23
+B: product over both ends against M/r, and det(1-2C) of a raw odd block
+  30 points, worst relative miss up to sign 8.91e-31
+  raw 17-site block det(1-2C)= (0.34160801528 + 0.22555920509j)  M/r= (0.341608014936 + 0.22555920482j)
+C: just past the wall, v=.5 w=1
+  gamma=.6 2pi/Delta=(0.8984098622 - 0.5j) omega/Delta=(0.25 + 0.1850126893j)
+  gamma=.8 2pi/Delta=(0.6845401466 - 0.5j) omega/Delta=(0.25 + 0.1085680707j)
+  gamma=1.1 2pi/Delta=(0.5092269485 - 0.5j) omega/Delta=(0.25 + 0.0654460931j)
+  gamma=1.4 2pi/Delta=(0.736319752 + 0.5j) omega/Delta=(-0.05609057364 + 0.368159876j)

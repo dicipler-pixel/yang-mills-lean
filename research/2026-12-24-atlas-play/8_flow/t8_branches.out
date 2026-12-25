@@ -1,0 +1,19 @@
+beta 90 flux branch at 16,32,64: 6.2581 6.2769 6.2816 extrap 6.2832 4 beta 6.2832
+beta 80 flux branch at 16,32,64: 5.5541 5.5770 5.5829 extrap 5.5849 4 beta 5.5851
+beta 70 flux branch at 16,32,64: 4.8342 4.8711 4.8821 extrap 4.8857 4 beta 4.8869
+beta 60 flux branch at 16,32,64: 4.0812 4.1506 4.1746 extrap 4.1827 4 beta 4.1888
+beta 50 flux branch at 16,32,64: 3.2595 3.3948 3.4490 extrap 3.4671 4 beta 3.4907
+beta 45 flux branch at 16,32,64: 2.8024 2.9908 3.0711 extrap 3.0979 4 beta 3.1416
+beta 40 flux branch at 16,32,64: 2.2953 2.5567 2.6745 extrap 2.7138 4 beta 2.7925
+beta 35 flux branch at 16,32,64: 1.7665 2.0761 2.2474 extrap 2.3045 4 beta 2.4435
+beta 30 flux branch at 16,32,64: 1.3027 1.5451 1.7701 extrap 1.8452 4 beta 2.0944
+beta 25 flux branch at 16,32,64: 0.9075 1.0758 1.2439 extrap 1.2999 4 beta 1.7453
+beta 20 flux branch at 16,32,64: 0.5823 0.6900 0.7976 extrap 0.8335 4 beta 1.3963
+beta 15 flux branch at 16,32,64: 0.3282 0.3888 0.4493 extrap 0.4695 4 beta 1.0472
+beta 10 flux branch at 16,32,64: 0.1461 0.1730 0.1999 extrap 0.2089 4 beta 0.6981
+smooth A 12 E- 9.0410 departure 17.3877 ratio 1.9232
+smooth B 12 E- 2.4015 departure 5.4540 ratio 2.2711
+smooth A 24 E- 9.2455 departure 28.2241 ratio 3.0527
+smooth B 24 E- 2.4507 departure 8.1740 ratio 3.3353
+smooth A 36 E- 9.2840 departure 32.3683 ratio 3.4864
+smooth B 36 E- 2.4600 departure 9.0329 ratio 3.6719

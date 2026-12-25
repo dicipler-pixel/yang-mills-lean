@@ -1,0 +1,7 @@
+trace 34 classes 19 hands [-31, -14, -9, -7, -6, -4, -2, -1, -1, 0, 1, 1, 2, 4, 6, 7, 9, 14, 31]
+trace 123 classes 14 hands [-120, -24, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 24, 120]
+Catalan block RLLRRLLR hand 0
+period 2 moved merge / Var at e=.1,.01,.001 [0.99992 1.      1.     ]
+period 5 moved merge / Var at e=.1,.01,.001 [1.00932 1.00113 1.00011]
+period 16 moved merge / Var at e=.1,.01,.001 [0.95991 0.9965  0.99966]
+period 64 moved merge / Var at e=.1,.01,.001 [0.90514 0.95451 0.99524]

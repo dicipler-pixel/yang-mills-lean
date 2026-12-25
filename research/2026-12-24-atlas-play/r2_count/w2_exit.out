@@ -1,0 +1,23 @@
+filter 1e-6 formula exit 0.271636928 level j=1
+filter 1e-8 formula exit 0.271636928 level j=1
+filter 1e-9 formula exit 0.169169939 level j=2
+filter 1e-10 formula exit 0.169169939 level j=2
+filter 1e-12 formula exit 0.122791577 level j=3
+filter 1e-14 formula exit 0.122791577 level j=3
+filter 1e-20 formula exit 0.0791894992 level j=5
+filter 1e-40 formula exit 0.0418758668 level j=10
+closed constant (pi/2) Delta/|dDelta/dm| = (3.930161724 + 0.0j)
+ depth 1e-40: gamma*ln(1/delta)= 3.8569099
+ depth 1e-80: gamma*ln(1/delta)= 3.9678712
+ depth 1e-160: gamma*ln(1/delta)= 3.9278726
+ depth 1e-320: gamma*ln(1/delta)= 3.9551989
+ depth 1e-640: gamma*ln(1/delta)= 3.9212732
+ depth 1e-1280: gamma*ln(1/delta)= 3.927989
+raw filter 1e-6: sign change True ; secant exit 0.271636928
+raw filter 1e-9: sign change True ; secant exit 0.169169936
+raw filter 1e-12: sign change True ; secant exit 0.122795333
+raw filter 1e-16: sign change False ; secant exit 0.0966214751
+
+real	10m11.053s
+user	4m35.793s
+sys	0m0.132s

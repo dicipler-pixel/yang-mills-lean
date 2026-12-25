@@ -1,0 +1,85 @@
+[0] the map, checked: 4_memory chain (boost s ln q, seam 2k) with clamped ends vs the Jacobi row
+  one turned over, 30 faces: 4_memory chain root 0.3313289922   Jacobi row 0.3313289922
+  2_walls numbers: v+w = 1.0, w-v = 0.666667 = Gamma, sqrt(vw) = 0.372678 = a; ln(w/v) = 1.609438 = ln q = t
+
+[1] safe thresholds: least pivot from which some future keeps every pivot positive
+  k0 = 0.300 wall: d*_up 0.17292  d*_down 0.03458  (constant-continuation root 0.17292)
+  k0 = 0.500 wall: d*_up 0.18552  d*_down 0.03710  (constant-continuation root 0.18552)
+  k0 = 0.700 wall: d*_up 0.20955  d*_down 0.04191  (constant-continuation root 0.20955)
+  k0 = 0.800 wall: d*_up 0.22968  d*_down 0.04594  (constant-continuation root 0.22968)
+  k0 = 0.900 wall: d*_up 0.26213  d*_down 0.05243  (constant-continuation root 0.26213)
+  k0 = 0.950 wall: d*_up 0.28962  d*_down 0.05792  (constant-continuation root 0.28962)
+  k0 = 0.990 wall: d*_up 0.33254  d*_down 0.06651  (constant-continuation root 0.33254)
+  k0 = 0.999 wall: d*_up 0.35946  d*_down 0.07189  (constant-continuation root 0.35946)
+
+[2] price of holding level k0 against random signs (N = 4000, 12 rows each); last column checks the held row by eigenvalue
+  nature p=0.50 k0=0.300 wall: price 0.2587 +- 0.0020 flips/step; held slowest min over rows 0.21892 >= k0 0.21892: True;  unhelped 0.0000
+  nature p=0.50 k0=0.500 wall: price 0.4996 +- 0.0021 flips/step; held slowest min over rows 0.37178 >= k0 0.36486: True;  unhelped 0.0000
+  nature p=0.50 k0=0.700 wall: price 0.5007 +- 0.0019 flips/step; held slowest min over rows 0.51487 >= k0 0.51081: True;  unhelped 0.0000
+  nature p=0.50 k0=0.800 wall: price 0.4999 +- 0.0020 flips/step; held slowest min over rows 0.72973 >= k0 0.58378: True;  unhelped 0.0000
+  nature p=0.50 k0=0.900 wall: price 0.5019 +- 0.0024 flips/step; held slowest min over rows 0.72973 >= k0 0.65675: True;  unhelped 0.0000
+  nature p=0.50 k0=0.950 wall: price 0.5062 +- 0.0016 flips/step; held slowest min over rows 0.72973 >= k0 0.69324: True;  unhelped 0.0000
+  nature p=0.50 k0=0.990 wall: price 0.4988 +- 0.0024 flips/step; held slowest min over rows 0.72973 >= k0 0.72243: True;  unhelped 0.0000
+  nature p=0.50 k0=0.999 wall: price 0.5026 +- 0.0014 flips/step; held slowest min over rows 0.72973 >= k0 0.72900: True;  unhelped 0.0000
+  nature p=0.80 k0=0.300 wall: price 0.0579 +- 0.0012 flips/step; held slowest min over rows 0.21987 >= k0 0.21892: True;  unhelped 0.0069
+  nature p=0.80 k0=0.500 wall: price 0.1988 +- 0.0015 flips/step; held slowest min over rows 0.37342 >= k0 0.36486: True;  unhelped 0.0129
+  nature p=0.80 k0=0.700 wall: price 0.1998 +- 0.0024 flips/step; held slowest min over rows 0.54447 >= k0 0.51081: True;  unhelped 0.0103
+  nature p=0.80 k0=0.800 wall: price 0.2041 +- 0.0014 flips/step; held slowest min over rows 0.72973 >= k0 0.58378: True;  unhelped 0.0115
+  nature p=0.80 k0=0.900 wall: price 0.1991 +- 0.0014 flips/step; held slowest min over rows 0.72973 >= k0 0.65675: True;  unhelped 0.0105
+  nature p=0.80 k0=0.950 wall: price 0.1974 +- 0.0015 flips/step; held slowest min over rows 0.72973 >= k0 0.69324: True;  unhelped 0.0058
+  nature p=0.80 k0=0.990 wall: price 0.2007 +- 0.0019 flips/step; held slowest min over rows 0.72973 >= k0 0.72243: True;  unhelped 0.0085
+  nature p=0.80 k0=0.999 wall: price 0.2034 +- 0.0016 flips/step; held slowest min over rows 0.72973 >= k0 0.72900: True;  unhelped 0.0085
+  nature p=0.95 k0=0.300 wall: price 0.0047 +- 0.0003 flips/step; held slowest min over rows 0.23268 >= k0 0.21892: True;  unhelped 0.0832
+  nature p=0.95 k0=0.500 wall: price 0.0504 +- 0.0011 flips/step; held slowest min over rows 0.72973 >= k0 0.36486: True;  unhelped 0.0946
+  nature p=0.95 k0=0.700 wall: price 0.0516 +- 0.0010 flips/step; held slowest min over rows 0.72973 >= k0 0.51081: True;  unhelped 0.1068
+  nature p=0.95 k0=0.800 wall: price 0.0501 +- 0.0009 flips/step; held slowest min over rows 0.72973 >= k0 0.58378: True;  unhelped 0.0557
+  nature p=0.95 k0=0.900 wall: price 0.0511 +- 0.0009 flips/step; held slowest min over rows 0.72973 >= k0 0.65675: True;  unhelped 0.0991
+  nature p=0.95 k0=0.950 wall: price 0.0498 +- 0.0012 flips/step; held slowest min over rows 0.72973 >= k0 0.69324: True;  unhelped 0.0855
+  nature p=0.95 k0=0.990 wall: price 0.0497 +- 0.0009 flips/step; held slowest min over rows 0.72973 >= k0 0.72243: True;  unhelped 0.0857
+  nature p=0.95 k0=0.999 wall: price 0.0498 +- 0.0012 flips/step; held slowest min over rows 0.72973 >= k0 0.72900: True;  unhelped 0.0858
+  reference: flipping every down costs 1-p, and leaves only up runs (the wall exactly)
+
+[3] does the price per step settle as the row grows? (p = 0.5, k0 = 0.9 wall)
+  N=   250: price 0.5070
+  N=  1000: price 0.4914
+  N=  4000: price 0.4998
+  N= 16000: price 0.4994
+
+[4] what the helped row looks like (p = 0.5): share of hills, valleys and kept signs among bonds
+  k0=0.5 wall: hills 0.0001 valleys 0.0001 kept 0.9999; net climb per step +1.000; mean run length 1.00, shortest run between turns 1
+  k0=0.9 wall: hills 0.0000 valleys 0.0000 kept 1.0000; net climb per step +1.000; mean run length nan, shortest run between turns None
+  k0=0.99 wall: hills 0.0000 valleys 0.0000 kept 1.0000; net climb per step +1.000; mean run length nan, shortest run between turns None
+
+[5] backwards (a): the same helper reading the row from the far end
+  p=0.5 k0=0.5 wall: price forward 0.5035  backward 0.4954; backward row slowest min 0.37342 >= 0.36486
+  p=0.5 k0=0.9 wall: price forward 0.4991  backward 0.5003; backward row slowest min 0.72973 >= 0.65675
+  p=0.5 k0=0.99 wall: price forward 0.4992  backward 0.5004; backward row slowest min 0.72973 >= 0.72243
+  p=0.95 k0=0.5 wall: price forward 0.0497  backward 0.9467; backward row slowest min 0.37174 >= 0.36486
+  p=0.95 k0=0.9 wall: price forward 0.0506  backward 0.9391; backward row slowest min 0.72973 >= 0.65675
+  p=0.95 k0=0.99 wall: price forward 0.0493  backward 0.9443; backward row slowest min 0.72973 >= 0.72243
+
+[6] backwards (b): the opposite goal. A breaker with the same kept number pulls the slowest swing under k0
+  1 consecutive faces turned over in an all-up row: slowest 0.33133
+  2 consecutive faces turned over in an all-up row: slowest 0.13765
+  3 consecutive faces turned over in an all-up row: slowest 0.06015
+  4 consecutive faces turned over in an all-up row: slowest 0.02673
+  5 consecutive faces turned over in an all-up row: slowest 0.01193
+  6 consecutive faces turned over in an all-up row: slowest 0.00533
+  7 consecutive faces turned over in an all-up row: slowest 0.00239
+  to pull the slowest swing under 0.5 wall the breaker needs 1 flips in all, whatever the length (price per step -> 0)
+  to pull the slowest swing under 0.2 wall the breaker needs 2 flips in all, whatever the length (price per step -> 0)
+  to pull the slowest swing under 0.1 wall the breaker needs 3 flips in all, whatever the length (price per step -> 0)
+  to pull the slowest swing under 0.01 wall the breaker needs 6 flips in all, whatever the length (price per step -> 0)
+  ratio of successive levels: 2.4071 2.2883 2.2506 2.2399 2.2370 2.2363   sqrt q = 2.2361
+
+[7] backwards (c): the 4_memory goal on the same row: keep the door OPEN at k0 below the wall
+  k0=0.5 wall, p=0.5: pull home -> mean T 0.9165 at price 0.4976;  push out -> mean T nan at price 0.0060
+  k0=0.5 wall, p=0.95: pull home -> mean T 0.9165 at price 0.4995;  push out -> mean T nan at price 0.0006
+  k0=0.9 wall, p=0.5: pull home -> mean T nan at price 0.0174;  push out -> mean T nan at price 0.0096
+  k0=0.9 wall, p=0.95: pull home -> mean T nan at price 0.0267;  push out -> mean T nan at price 0.0092
+
+[8] 2_walls glue: the alternating row is the v,w chain; a slip in it holds a swing at the quarter turn
+  N=41: plain alternating, eigenvalues nearest 0: [3.33066907e-16 6.68989531e-01];  with one slip: [6.66133815e-16 6.74697320e-01]  (k = pi/2 means lambda = 0)
+  N=81: plain alternating, eigenvalues nearest 0: [3.33066907e-16 6.67277678e-01];  with one slip: [5.55111512e-16 6.68935749e-01]  (k = pi/2 means lambda = 0)
+  N=161: plain alternating, eigenvalues nearest 0: [1.99840144e-15 6.66823325e-01];  with one slip: [1.55431223e-15 6.67270314e-01]  (k = pi/2 means lambda = 0)
+  gap of the alternating row around the quarter turn: half-width pi/2 - arccos(Gamma) = 0.729728 = wall 0.729728

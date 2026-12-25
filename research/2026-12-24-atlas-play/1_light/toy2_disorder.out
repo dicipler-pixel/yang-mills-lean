@@ -1,0 +1,34 @@
+exact ledger per face 0.2876820724517809
+all alike                                  ledger/face 0.287682 | mean T 0.50002 | share of colours with decay<0.01: 0.662 | min,max decay 0.0000 1.0940 | back vs forth |dL| 0.0e+00, |dr| max 0.000
+alternating (real glass/air stack)         ledger/face 0.287682 | mean T 0.50000 | share of colours with decay<0.01: 0.662 | min,max decay 0.0000 1.0940 | back vs forth |dL| 0.0e+00, |dr| max 2.000
+random signs                               ledger/face 0.287683 | mean T 0.00002 | share of colours with decay<0.01: 0.000 | min,max decay -0.0000 0.4007 | back vs forth |dL| 6.4e-11, |dr| max 2.000
+half + then half - (glued to its mirror)   ledger/face 0.287682 | mean T 0.36756 | share of colours with decay<0.01: 0.619 | min,max decay 0.0000 1.0740 | back vs forth |dL| 0.0e+00, |dr| max 2.000
+two same halves                            ledger/face 0.287682 | mean T 0.50002 | share of colours with decay<0.01: 0.662 | min,max decay 0.0000 1.0940 | back vs forth |dL| 0.0e+00, |dr| max 0.000
+random sizes, same mean ledger             ledger/face 0.287683 | mean T 0.00000 | share of colours with decay<0.01: 0.000 | min,max decay 0.0420 0.4086 | back vs forth |dL| 2.4e-10, |dr| max 2.000
+mean T of random signs as N grows, 200 draws (colour average)
+10 mean T 0.16837  ordered floor 1-g=0.500  T*N 1.684  ledger 0.28768 +- 4.6e-17 (grid resolves poorly when large)
+30 mean T 0.02149  ordered floor 1-g=0.500  T*N 0.645  ledger 0.28768 +- 6.5e-06 (grid resolves poorly when large)
+100 mean T 0.00021  ordered floor 1-g=0.500  T*N 0.021  ledger 0.28767 +- 4.5e-05 (grid resolves poorly when large)
+300 mean T 0.00003  ordered floor 1-g=0.500  T*N 0.008  ledger 0.28767 +- 3.0e-05 (grid resolves poorly when large)
+out and back: N faces +g then N faces -g, one layer phase between; the live resonance at phi=0
+2 T(0)=1.000000000000 half width 0.1440832685769076  width*z^n = 1.2967494171921683  same-sign twin T(0)=4.82e-02
+4 T(0)=1.000000000000 half width 0.012665118543354921  width*z^n = 1.0258746020117486  same-sign twin T(0)=6.09e-04
+6 T(0)=1.000000000000 half width 0.0013755345636130138  width*z^n = 1.002764696873887  same-sign twin T(0)=7.53e-06
+8 T(0)=1.000000000000 half width 0.0001524623051816813  width*z^n = 1.000305184297011  same-sign twin T(0)=9.29e-08
+10 T(0)=1.000000000003 half width 1.693566149591407e-05  width*z^n = 1.00003387567223  same-sign twin T(0)=1.15e-09
+absorption: two limits. eps = loss per layer; colour-average absorbed = 1-T-|r|^2
+eps 1e-01 N    10 absorbed 0.58853 returned 0.36183 passed 0.04964
+eps 1e-01 N   100 absorbed 0.63856 returned 0.36144 passed 0.00000
+eps 1e-01 N  1000 absorbed 0.63856 returned 0.36144 passed 0.00000
+eps 1e-02 N    10 absorbed 0.14952 returned 0.46145 passed 0.38902
+eps 1e-02 N   100 absorbed 0.53409 returned 0.42586 passed 0.04005
+eps 1e-02 N  1000 absorbed 0.57447 returned 0.42553 passed 0.00000
+eps 1e-02 N 10000 absorbed 0.57447 returned 0.42553 passed 0.00000
+eps 1e-03 N    10 absorbed 0.01763 returned 0.49513 passed 0.48724
+eps 1e-03 N   100 absorbed 0.15001 returned 0.46928 passed 0.38071
+eps 1e-03 N  1000 absorbed 0.52548 returned 0.43520 passed 0.03932
+eps 1e-03 N 10000 absorbed 0.56512 returned 0.43488 passed 0.00000
+eps 1e-04 N    10 absorbed 0.00180 returned 0.49948 passed 0.49872
+eps 1e-04 N   100 absorbed 0.01861 returned 0.49558 passed 0.48581
+eps 1e-04 N  1000 absorbed 0.15058 returned 0.46904 passed 0.38038
+eps 1e-04 N 10000 absorbed 0.52465 returned 0.43609 passed 0.03926

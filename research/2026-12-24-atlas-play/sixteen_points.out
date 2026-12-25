@@ -1,0 +1,11 @@
+1. graph on 16 points: N 204 D 38 ratio 102/19 5.368421052631579  Kozlov 2017 bound 168/31 5.419354838709677
+2. staircase graphs listed 18737  best cut-minimal one 27/5 5.4 (6, 6, 6, 4, 4, 4)  graph above is lower: True
+3. heap family
+   16 162 30 excess 1/15 formula agrees True  Kozlov excess 8/93
+   24 562 70 excess 1/35 formula agrees True  Kozlov excess 4/71
+   32 1346 126 excess 1/63 formula agrees True  Kozlov excess 16/381
+   40 2642 198 excess 1/99 formula agrees True  Kozlov excess 20/597
+   48 4578 286 excess 1/143 formula agrees True  Kozlov excess 8/287
+   56 7282 390 excess 1/195 formula agrees True  Kozlov excess 28/1173
+   64 10882 510 excess 1/255 formula agrees True  Kozlov excess 32/1533
+   72 15506 646 excess 1/323 formula agrees True  Kozlov excess 12/647

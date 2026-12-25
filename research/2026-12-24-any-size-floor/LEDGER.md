@@ -40,3 +40,6 @@
 - **Learned.** From these inputs the formula is the best possible; an explicit 2 x 2 matrix reaches it.
 - **Not moved.** The end of the range: 0.1435416 for SU(3), 0.099747 for SU(2).
 - **Next.** Measure how much of the second order returns a single loop to a single loop.
+
+## 24 December 2026, evening: atlas play
+Went around the problem instead of at it. Eight players, four breakers, all 207 atlas cards read. Record in `../2026-12-24-atlas-play/README.md`. Nothing in THEOREM.md changes. Kept from it for this problem: doors that disagree hold a floor under the misfit but do not hold the slowest tick up, in the small classical sheet tried.

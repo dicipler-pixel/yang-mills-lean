@@ -1,0 +1,39 @@
+A. N like faces; colour average of T, of ln(1/T)/N, against 1-g and -ln(1-g^2)
+g=0.2000 N=   1 <T>=0.960000  1-g=0.800000  1-g^2=0.960000 ray=0.960000 | ledger/face 0.040822 exact 0.040822
+g=0.2000 N=   2 <T>=0.923077  1-g=0.800000  1-g^2=0.960000 ray=0.923077 | ledger/face 0.040822 exact 0.040822
+g=0.2000 N=   3 <T>=0.891429  1-g=0.800000  1-g^2=0.960000 ray=0.888889 | ledger/face 0.040822 exact 0.040822
+g=0.2000 N=  10 <T>=0.806818  1-g=0.800000  1-g^2=0.960000 ray=0.705882 | ledger/face 0.040822 exact 0.040822
+g=0.2000 N=  30 <T>=0.800002  1-g=0.800000  1-g^2=0.960000 ray=0.444444 | ledger/face 0.040822 exact 0.040822
+g=0.2000 N= 100 <T>=0.800000  1-g=0.800000  1-g^2=0.960000 ray=0.193548 | ledger/face 0.040822 exact 0.040822
+g=0.2000 N= 300 <T>=0.800000  1-g=0.800000  1-g^2=0.960000 ray=0.074074 | ledger/face 0.040822 exact 0.040822
+g=0.5000 N=   1 <T>=0.750000  1-g=0.500000  1-g^2=0.750000 ray=0.750000 | ledger/face 0.287682 exact 0.287682
+g=0.5000 N=   2 <T>=0.600000  1-g=0.500000  1-g^2=0.750000 ray=0.600000 | ledger/face 0.287682 exact 0.287682
+g=0.5000 N=   3 <T>=0.535714  1-g=0.500000  1-g^2=0.750000 ray=0.500000 | ledger/face 0.287682 exact 0.287682
+g=0.5000 N=  10 <T>=0.500017  1-g=0.500000  1-g^2=0.750000 ray=0.230769 | ledger/face 0.287682 exact 0.287682
+g=0.5000 N=  30 <T>=0.500000  1-g=0.500000  1-g^2=0.750000 ray=0.090909 | ledger/face 0.287682 exact 0.287682
+g=0.5000 N= 100 <T>=0.500000  1-g=0.500000  1-g^2=0.750000 ray=0.029126 | ledger/face 0.287682 exact 0.287682
+g=0.5000 N= 300 <T>=0.500000  1-g=0.500000  1-g^2=0.750000 ray=0.009901 | ledger/face 0.287682 exact 0.287682
+g=0.7071 N=   1 <T>=0.500000  1-g=0.292893  1-g^2=0.500000 ray=0.500000 | ledger/face 0.693147 exact 0.693147
+g=0.7071 N=   2 <T>=0.333333  1-g=0.292893  1-g^2=0.500000 ray=0.333333 | ledger/face 0.693147 exact 0.693147
+g=0.7071 N=   3 <T>=0.300000  1-g=0.292893  1-g^2=0.500000 ray=0.250000 | ledger/face 0.693147 exact 0.693147
+g=0.7071 N=  10 <T>=0.292893  1-g=0.292893  1-g^2=0.500000 ray=0.090909 | ledger/face 0.693147 exact 0.693147
+g=0.7071 N=  30 <T>=0.292893  1-g=0.292893  1-g^2=0.500000 ray=0.032258 | ledger/face 0.693147 exact 0.693147
+g=0.7071 N= 100 <T>=0.292893  1-g=0.292893  1-g^2=0.500000 ray=0.009901 | ledger/face 0.693147 exact 0.693147
+g=0.7071 N= 300 <T>=0.292894  1-g=0.292893  1-g^2=0.500000 ray=0.003322 | ledger/face 0.693147 exact 0.693147
+g=0.9000 N=   1 <T>=0.190000  1-g=0.100000  1-g^2=0.190000 ray=0.190000 | ledger/face 1.660731 exact 1.660731
+g=0.9000 N=   2 <T>=0.104972  1-g=0.100000  1-g^2=0.190000 ray=0.104972 | ledger/face 1.660731 exact 1.660731
+g=0.9000 N=   3 <T>=0.100262  1-g=0.100000  1-g^2=0.190000 ray=0.072519 | ledger/face 1.660731 exact 1.660731
+g=0.9000 N=  10 <T>=0.100000  1-g=0.100000  1-g^2=0.190000 ray=0.022919 | ledger/face 1.660731 exact 1.660731
+g=0.9000 N=  30 <T>=0.100000  1-g=0.100000  1-g^2=0.190000 ray=0.007758 | ledger/face 1.660731 exact 1.660731
+g=0.9000 N= 100 <T>=0.099999  1-g=0.100000  1-g^2=0.190000 ray=0.002340 | ledger/face 1.660731 exact 1.660731
+g=0.9000 N= 300 <T>=0.099997  1-g=0.100000  1-g^2=0.190000 ray=0.000781 | ledger/face 1.660731 exact 1.660731
+B. half-endless stack: 1-|r|^2 averaged, pass share, and where the ledger is paid
+g=0.2000 half-endless pass 0.829547  share 0.871812 exact 1-(2/pi)asin g=0.871812  ledger in gap 0.040822 of 0.040822  turn of r across gap/pi -1.12569
+g=0.5000 half-endless pass 0.564009  share 0.666666 exact 1-(2/pi)asin g=0.666667  ledger in gap 0.287682 of 0.287682  turn of r across gap/pi -1.33333
+g=0.7071 half-endless pass 0.363380  share 0.500000 exact 1-(2/pi)asin g=0.500000  ledger in gap 0.693147 of 0.693147  turn of r across gap/pi -1.49902
+g=0.9000 half-endless pass 0.146019  share 0.287132 exact 1-(2/pi)asin g=0.287133  ledger in gap 1.660731 of 1.660731  turn of r across gap/pi -1.71287
+C. the wall colour sin(phi)=g : T dies like a power, not an exponential
+10 T=2.9126e-02 1/(1+N^2 g^2/(1-g^2))=2.9126e-02 mid gap ln1/T per face 0.95999 tau=1.09861 top of band T=1.0000
+100 T=2.9991e-04 1/(1+N^2 g^2/(1-g^2))=2.9991e-04 mid gap ln1/T per face 1.08475 tau=1.09861 top of band T=1.0000
+1000 T=3.0000e-06 1/(1+N^2 g^2/(1-g^2))=3.0000e-06 mid gap ln1/T per face 1.09723 tau=1.09861 top of band T=1.0000
+10000 T=3.0000e-08 1/(1+N^2 g^2/(1-g^2))=3.0000e-08 mid gap ln1/T per face 1.09847 tau=1.09861 top of band T=1.0000

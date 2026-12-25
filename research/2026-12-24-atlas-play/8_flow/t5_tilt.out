@@ -1,0 +1,24 @@
+TILT beta between the two half-turn axes: E- floor
+0 [np.float64(0.0), np.float64(0.0), np.float64(0.0)]
+10 [np.float64(0.0912), np.float64(0.119), np.float64(0.1461)]
+20 [np.float64(0.3629), np.float64(0.474), np.float64(0.5823)]
+30 [np.float64(0.8091), np.float64(1.059), np.float64(1.3027)]
+45 [np.float64(1.7834), np.float64(2.3456), np.float64(2.8024)]
+60 [np.float64(3.0807), np.float64(3.8611), np.float64(4.0812)]
+70 [np.float64(4.095), np.float64(4.702), np.float64(4.8342)]
+80 [np.float64(5.0594), np.float64(5.4642), np.float64(5.5541)]
+85 [np.float64(5.4791), np.float64(5.8275), np.float64(5.9074)]
+90 [np.float64(5.8687), np.float64(6.1829), np.float64(6.2581)]
+BOW TIE of two loops of N edges, doors sz,sx: 2N(1-cos(pi/2N))
+3 0.8038475772933678 times N 2.411542731880103
+4 0.6089637399097061 times N 2.4358549596388244
+6 0.40889008453118025 times N 2.4533405071870815
+12 0.20532332702855083 times N 2.46387992434261
+48 0.051399602268894284 times N 2.4671809089069257
+NORMALITY of H = D + A on the sheet; D = P (rank one)
+3 |[H,H*]|^2/8 = 5.398048  E- = 5.398048  departure 6.29213  per room 0.699126  Re lam range 0.0895 0.9105
+4 |[H,H*]|^2/8 = 5.868676  E- = 5.868676  departure 11.87623  per room 0.742264  Re lam range 0.1085 0.9275
+6 |[H,H*]|^2/8 = 6.104337  E- = 6.104337  departure 16.58471  per room 0.460687  Re lam range 0.0409 0.9591
+8 |[H,H*]|^2/8 = 6.182865  E- = 6.182865  departure 19.82910  per room 0.309830  Re lam range 0.0130 0.9906
+12 |[H,H*]|^2/8 = 6.238660  E- = 6.238660  departure 22.15573  per room 0.153859  Re lam range 0.0025 0.9966
+16 |[H,H*]|^2/8 = 6.258149  E- = 6.258149  departure 23.52503  per room 0.091895  Re lam range 0.0008 0.9991

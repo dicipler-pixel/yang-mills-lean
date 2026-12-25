@@ -1,0 +1,8 @@
+g=0.2000: colour-mean pass N=1,2,3,10,30,100: 0.960000 0.923077 0.891429 0.806818 0.800002 0.800000   limit integral 0.8000000000  1-g = 0.8000000000
+g=0.5000: colour-mean pass N=1,2,3,10,30,100: 0.750000 0.600000 0.535714 0.500017 0.500000 0.500000   limit integral 0.5000000000  1-g = 0.5000000000
+g=0.7071: colour-mean pass N=1,2,3,10,30,100: 0.500000 0.333333 0.300000 0.292893 0.292893 0.292894   limit integral 0.2928932188  1-g = 0.2928932188
+g=0.9000: colour-mean pass N=1,2,3,10,30,100: 0.190000 0.104972 0.100262 0.100000 0.100011 0.099998   limit integral 0.1000000000  1-g = 0.1000000000
+check N=1 equals 1-g^2 and N=2 by formula: at g=1/2, 0.75 0.75
+g=0.5000: half-endless stack, colour-mean entry 0.564009   share of colours that pass 0.6666   1 - 2/pi = 0.363380
+g=0.7071: half-endless stack, colour-mean entry 0.363380   share of colours that pass 0.5000   1 - 2/pi = 0.363380
+g=0.8000: half-endless stack, colour-mean entry 0.264264   share of colours that pass 0.4097   1 - 2/pi = 0.363380

@@ -1,0 +1,64 @@
+A. entering an endless stack: closed form against direct fixed point
+g 0.2000 formula 0.829547 fixed point 0.829547 lossy long stack 1-|r|^2 0.83117
+g 0.5000 formula 0.564009 fixed point 0.564009 lossy long stack 1-|r|^2 0.56512
+g 0.7071 formula 0.363380 fixed point 0.363380 lossy long stack 1-|r|^2 0.36410
+g 0.9000 formula 0.146019 fixed point 0.146019 lossy long stack 1-|r|^2 0.14631
+   at g^2=1/2 : 0.36338022763241856 1-2/pi = 0.3633802276324186
+B. out-and-back resonance width * z^n for other g
+g 0.3000 n 6 width*z^n 0.631860  2g 0.600000 2g/(1-g^2) 0.659341
+g 0.3000 n 9 width*z^n 0.604654  2g 0.600000 2g/(1-g^2) 0.659341
+g 0.3000 n 12 width*z^n 0.600716  2g 0.600000 2g/(1-g^2) 0.659341
+g 0.5000 n 6 width*z^n 1.002765  2g 1.000000 2g/(1-g^2) 1.333333
+g 0.5000 n 9 width*z^n 1.000102  2g 1.000000 2g/(1-g^2) 1.333333
+g 0.5000 n 12 width*z^n 1.000004  2g 1.000000 2g/(1-g^2) 1.333333
+g 0.7071 n 6 width*z^n 1.414286  2g 1.414214 2g/(1-g^2) 2.828427
+g 0.7071 n 9 width*z^n 1.414214  2g 1.414214 2g/(1-g^2) 2.828427
+g 0.7071 n 12 width*z^n 1.414214  2g 1.414214 2g/(1-g^2) 2.828427
+C. ring of L layers: colours that pass vs card B95 cycle modes at threshold eps=g^2
+3 0.5000 passing 2 census 2
+3 0.7071 passing 2 census 2
+4 0.5000 passing 3 census 3
+4 0.7071 passing 3 census 3
+7 0.5000 passing 4 census 4
+7 0.7071 passing 4 census 4
+12 0.5000 passing 9 census 9
+12 0.7071 passing 7 census 7
+60 0.5000 passing 41 census 41
+60 0.7071 passing 31 census 31
+601 0.5000 passing 400 census 400
+601 0.7071 passing 300 census 300
+D. endless shells: law near the dark colour, T*M^2 = 4 s^2/(1 - 2 sin s cos s/s + sin^2 s/s^2), s = M phi
+0.5 4.229162703910883 4.229162791209086
+1 5.007661661630593 5.007661776049954
+2 10.093957321640692 10.093957711084203
+4 81.17113615908261 81.17116656929997
+7 225.99015195594373 225.99040275814227
+E. disorder at more care: T typical, and the two protected colours
+30 mean ln1/T per face at phi=0,.2,pi/4,1.2,pi/2: [0.1212 0.2675 0.3345 0.2688 0.1291]  ln(4/3)=0.2877
+100 mean ln1/T per face at phi=0,.2,pi/4,1.2,pi/2: [0.0703 0.2719 0.3396 0.2705 0.0732]  ln(4/3)=0.2877
+300 mean ln1/T per face at phi=0,.2,pi/4,1.2,pi/2: [0.0494 0.2667 0.3406 0.2818 0.0436]  ln(4/3)=0.2877
+1000 mean ln1/T per face at phi=0,.2,pi/4,1.2,pi/2: [0.026  0.2613 0.342  0.2808 0.028 ]  ln(4/3)=0.2877
+F. same electrons, stronger nucleus: ledger of the last N electrons
+2 electrons 2:0.1538 3:0.0575 4:0.0299 7:0.0089 20:0.0010 36:0.0003 54:0.0002 79:0.0001 100:0.0001
+3 electrons 3:1.4500 4:1.0016 5:0.8275 8:0.6406 20:0.5102 36:0.4776 54:0.4621 79:0.4467 100:0.4324
+10 electrons 10:0.8391 11:0.7118 12:0.6526 15:0.5746 20:0.5268 36:0.4818 54:0.4646 79:0.4506 100:0.4417
+18 electrons 18:1.0224 19:0.9143 20:0.8591 23:0.7788 20:0.8591 36:0.6800 54:0.6356 79:0.5976 100:0.5678
+hydrogenic walls: one 0.44628710262841953  two 0.6063725179754922
+G. glue two atoms: atom, atom+itself, atom+its mirror (colour averages)
+10 one ledger 0.83910 mean T 0.50804 T(0) 6.136e-02 T(pi/2) 0.7811
+10 twice ledger 1.67820 mean T 0.38404 T(0) 1.002e-03 T(pi/2) 1.0000
+10 mirror ledger 1.67820 mean T 0.35159 T(0) 1.000e+00 T(pi/2) 0.4106
+10 reverse only ledger 1.67820 mean T 0.38761 T(0) 1.002e-03 T(pi/2) 1.0000
+18 one ledger 1.02235 mean T 0.46143 T(0) 1.414e-02 T(pi/2) 0.3984
+18 twice ledger 2.04470 mean T 0.34274 T(0) 5.071e-05 T(pi/2) 1.0000
+18 mirror ledger 2.04470 mean T 0.32870 T(0) 1.000e+00 T(pi/2) 0.0619
+18 reverse only ledger 2.04470 mean T 0.33599 T(0) 5.071e-05 T(pi/2) 1.0000
+54 one ledger 1.02494 mean T 0.47393 T(0) 1.174e-03 T(pi/2) 0.1345
+54 twice ledger 2.04989 mean T 0.35367 T(0) 3.450e-07 T(pi/2) 1.0000
+54 mirror ledger 2.04989 mean T 0.34310 T(0) 1.000e+00 T(pi/2) 0.0052
+54 reverse only ledger 2.04989 mean T 0.35883 T(0) 3.450e-07 T(pi/2) 1.0000
+H. mean T of the endless shell stack, digits
+100 0.568645858
+200 0.568660055
+400 0.568663604
+800 0.568664491

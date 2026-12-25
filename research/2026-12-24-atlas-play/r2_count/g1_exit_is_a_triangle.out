@@ -1,0 +1,14 @@
+raw levels of a 14-cell block, filter 1e-9
+ m=.4 gamma=.1 levels 10  past the rim 0  odd triangles N=0  best cut D=0  max|phase|/pi=0.291744
+ m=.4 gamma=.1690 levels 10  past the rim 0  odd triangles N=0  best cut D=0  max|phase|/pi=0.499477
+ m=.4 gamma=.1693 levels 10  past the rim 2  odd triangles N=8  best cut D=1  max|phase|/pi=0.500399
+ m=.4 gamma=.2 levels 10  past the rim 2  odd triangles N=8  best cut D=1  max|phase|/pi=0.595751
+ m=.4 gamma=.25 levels 10  past the rim 2  odd triangles N=28  best cut D=5  max|phase|/pi=0.755994
+ m=.4 gamma=.2715 levels 10  past the rim 2  odd triangles N=28  best cut D=5  max|phase|/pi=0.827038
+ m=.4 gamma=.2718 levels 10  past the rim 4  odd triangles N=36  best cut D=8  max|phase|/pi=0.828039
+ m=.4 gamma=.35 levels 10  past the rim 6  odd triangles N=40  best cut D=12  max|phase|/pi=0.901206
+ m=.4 gamma=.45 levels 10  past the rim 6  odd triangles N=36  best cut D=8  max|phase|/pi=0.917751
+ m=0 gamma=.4 levels 14  past the rim 0  odd triangles N=0  best cut D=0  max|phase|/pi=0.364678
+ m=0 gamma=.474 levels 14  past the rim 0  odd triangles N=0  best cut D=0  max|phase|/pi=0.498986
+ m=0 gamma=.4745 levels 14  past the rim 14  odd triangles N=0  best cut D=0  max|phase|/pi=0.500603
+ m=0 gamma=.49 levels 14  past the rim 14  odd triangles N=0  best cut D=0  max|phase|/pi=0.59103

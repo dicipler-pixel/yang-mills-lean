@@ -1,0 +1,67 @@
+exact endless ledger 2 ln(2cosh(pi/2)/pi) = 0.9367453898813981  colour geometric mean T = 0.3919012477704969
+shells to     2 ledger 0.446287 route=endpoint 2lnM 1.3863 | colour avg ln1/T 0.446287 mean T 0.640000  T(0)=6.400e-01
+shells to     3 ledger 0.606373 route=endpoint 2lnM 2.1972 | colour avg ln1/T 0.606373 mean T 0.576000  T(0)=3.600e-01
+shells to     5 ledger 0.737402 route=endpoint 2lnM 3.2189 | colour avg ln1/T 0.737402 mean T 0.563388  T(0)=1.479e-01
+shells to    10 ledger 0.836828 route=endpoint 2lnM 4.6052 | colour avg ln1/T 0.836828 mean T 0.566789  T(0)=3.921e-02
+shells to    30 ledger 0.903415 route=endpoint 2lnM 6.8024 | colour avg ln1/T 0.903415 mean T 0.568455  T(0)=4.435e-03
+shells to   100 ledger 0.926745 route=endpoint 2lnM 9.2103 | colour avg ln1/T 0.926745 mean T 0.568646  T(0)=3.999e-04
+shells to  1000 ledger 0.935745 route=endpoint 2lnM 13.8155 | colour avg ln1/T 0.935745 mean T 0.568665  T(0)=4.000e-06
+shells to 10000 ledger 0.936645 route=endpoint 2lnM 18.4207
+near phi=0: T/phi^2 and phase of r
+phi -0.100 T=3.8593e-02 T/phi^2=3.8593 |r|=0.98051 arg r/pi=-0.04021
+phi -0.030 T=3.5901e-03 T/phi^2=3.9890 |r|=0.99820 arg r/pi=-0.01229
+phi -0.010 T=3.9994e-04 T/phi^2=3.9994 |r|=0.99980 arg r/pi=-0.00410
+phi -0.003 T=3.5678e-05 T/phi^2=3.9642 |r|=0.99998 arg r/pi=-0.00123
+phi +0.003 T=3.5678e-05 T/phi^2=3.9642 |r|=0.99998 arg r/pi=+0.00123
+phi +0.010 T=3.9994e-04 T/phi^2=3.9994 |r|=0.99980 arg r/pi=+0.00410
+phi +0.030 T=3.5901e-03 T/phi^2=3.9890 |r|=0.99820 arg r/pi=+0.01229
+phi +0.100 T=3.8593e-02 T/phi^2=3.8593 |r|=0.98051 arg r/pi=+0.04021
+scaling: T at phi=s/M
+0.5 [4.2281, 4.2292, 4.2292]
+1 [5.0058, 5.0076, 5.0077]
+2 [10.0839, 10.0939, 10.094]
+4 [80.6724, 81.1671, 81.1711]
+complete ladders used 102
+Z sym ledger route endpoint altsum(phi=pi/2) | min ledger at same endpoint, max | n_walls(g>.25) ledger share in 3 largest steps
+  2 He 0.1538 0.7945 0.7945 +0.7945 | 0.1538 0.1538 | 1 1.000
+  3 Li 1.4500 3.1229 3.1229 +2.1594 | 1.1122 1.8228 | 1 1.000
+  4 Be 1.1116 3.1508 3.1508 -1.1177 | 0.7918 1.8483 | 2 1.000
+  6 C  1.0151 3.7731 3.7731 -1.1867 | 0.6955 2.4323 | 3 0.966
+  7 N  0.9312 3.8264 3.8264 +2.0366 | 0.6000 2.4832 | 2 0.917
+  8 O  0.9823 4.1587 4.1587 -0.8636 | 0.6088 2.8034 | 2 0.916
+ 10 Ne 0.8391 4.1458 4.1458 -1.0148 | 0.4733 2.7909 | 2 0.878
+ 11 Na 1.7512 5.7709 5.7709 +3.3975 | 0.8213 4.3908 | 2 0.945
+ 12 Mg 1.3958 5.5478 5.5478 -2.2407 | 0.6922 4.1693 | 3 0.934
+ 18 Ar 1.0224 5.6379 5.6379 -2.0685 | 0.4653 4.2587 | 3 0.855
+ 19 K  1.7712 7.0359 7.0359 +4.1650 | 0.6832 5.6514 | 3 0.923
+ 20 Ca 1.4561 6.7966 6.7966 -3.0139 | 0.6046 5.4125 | 4 0.860
+ 26 Fe 1.1623 7.0682 7.0682 -2.1188 | 0.4979 5.6836 | 5 0.719
+ 36 Kr 1.0124 7.1555 7.1555 -2.6925 | 0.3651 5.7708 | 4 0.752
+ 37 Rb 1.6918 8.4208 8.4208 +4.6820 | 0.4913 7.0349 | 4 0.852
+ 54 Xe 1.0249 8.1329 8.1329 -3.3217 | 0.3117 6.7472 | 5 0.689
+ 55 Cs 1.6420 9.3075 9.3075 +5.1887 | 0.4006 7.9214 | 5 0.814
+ 64 Gd 1.1856 9.1700 9.1700 -2.6020 | 0.3334 7.7839 | 6 0.641
+ 79 Au 1.0496 9.2211 9.2211 +4.0953 | 0.2724 7.8350 | 3 0.706
+ 82 Pb 1.1134 9.5225 9.5225 -3.6675 | 0.2797 8.1363 | 4 0.651
+ 86 Rn 0.9810 9.2590 9.2590 -3.8038 | 0.2520 7.8729 | 3 0.672
+ 92 U  1.0832 9.9656 9.9656 -3.5470 | 0.2727 8.5794 | 5 0.615
+ 98 Cf 1.0710 10.1013 10.1013 -3.3137 | 0.2629 8.7151 | 5 0.616
+100 Fm 1.0641 10.1162 10.1162 -3.2893 | 0.2583 8.7300 | 5 0.616
+103 Lr 1.2139 10.4592 10.4592 +5.1646 | 0.2680 9.0730 | 4 0.678
+Z 2-10 ledger mean 0.9488 min 0.1538 (He) max 1.4500 (Li) endpoint mean 3.426
+Z 11-18 ledger mean 1.2833 min 1.0224 (Ar) max 1.7512 (Na) endpoint mean 5.740
+Z 19-36 ledger mean 1.2276 min 1.0124 (Kr) max 1.7712 (K) endpoint mean 7.163
+Z 37-54 ledger mean 1.2147 min 1.0249 (Xe) max 1.6918 (Rb) endpoint mean 8.260
+Z 55-86 ledger mean 1.1657 min 0.9810 (Rn) max 1.6420 (Cs) endpoint mean 9.271
+Z 87-120 ledger mean 1.1300 min 1.0641 (Fm) max 1.5257 (Fr) endpoint mean 10.089
+one peel atom forwards, backwards, shuffled (colour averages); Ne, Xe
+Ne forth ledger 0.839098 (sum 0.839098) mean T 0.50804 T(0) 0.06136 T(pi/2) 0.78106 mean r 0.31024 first face 0.31024
+Ne back ledger 0.839098 (sum 0.839098) mean T 0.50804 T(0) 0.06136 T(pi/2) 0.78106 mean r 0.06505 first face 0.06505
+Ne back, signs turned ledger 0.839098 (sum 0.839098) mean T 0.50804 T(0) 0.06136 T(pi/2) 0.78106 mean r -0.06505 first face -0.06505
+Ne shuffled ledger 0.839098 (sum 0.839098) mean T 0.51207 T(0) 0.06136 T(pi/2) 0.56452 mean r 0.66674 first face 0.66674
+Ne uniform ledger 0.473274 (sum 0.473274) mean T 0.78072 T(0) 0.06136 T(pi/2) 0.94877 mean r 0.22633 first face 0.22633
+Xe forth ledger 1.024944 (sum 1.024944) mean T 0.47393 T(0) 0.00117 T(pi/2) 0.13448 mean r 0.26719 first face 0.26719
+Xe back ledger 1.024944 (sum 1.024944) mean T 0.47393 T(0) 0.00117 T(pi/2) 0.13448 mean r 0.01260 first face 0.01260
+Xe back, signs turned ledger 1.024944 (sum 1.024944) mean T 0.47393 T(0) 0.00117 T(pi/2) 0.13448 mean r -0.01260 first face -0.01260
+Xe shuffled ledger 1.024944 (sum 1.024944) mean T 0.48907 T(0) 0.00117 T(pi/2) 0.68255 mean r 0.01535 first face 0.01535
+Xe uniform ledger 0.311698 (sum 0.311698) mean T 0.92347 T(0) 0.00117 T(pi/2) 0.99414 mean r 0.07658 first face 0.07658

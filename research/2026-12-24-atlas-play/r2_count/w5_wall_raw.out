@@ -1,0 +1,3 @@
+m=.2 cells 10 levels in window 10 worst miss 0.842 | 2pi/Delta (0.6564393 - 0.3673748j) Re omega/Delta 0.212899
+m=.2 cells 20 levels in window 10 worst miss 0.00102 | 2pi/Delta (0.6564393 - 0.3673748j) Re omega/Delta 0.212899
+m=.1 cells 20 levels in window 10 worst miss 0.444 | 2pi/Delta (0.6764584 - 0.4290413j) Re omega/Delta 0.22926

@@ -1,0 +1,25 @@
+E. like faces, colour on the wall sin(phi)=g, thickness jitter e
+  g=0.500 independent   e=1e-02 angle 60.02 +- 0.03 need 60.00
+  g=0.500 independent   e=1e-04 angle 59.95 +- 0.10 need 60.00
+  g=0.500 memory H=.75  e=1e-02 angle 51.55 +- 0.03 need 51.43
+  g=0.500 memory H=.75  e=1e-04 angle 51.47 +- 0.07 need 51.43
+  g=0.500 memory H=.25  e=1e-02 angle 71.94 +- 0.03 need 72.00
+  g=0.500 memory H=.25  e=1e-04 angle 72.04 +- 0.21 need 72.00
+  g=0.500 pairs (+,-)   e=1e-02 angle 89.76 +- 0.01 need 90.00
+  g=0.500 pairs (+,-)   e=1e-04 angle 89.61 +- 0.00 need 90.00
+  g=0.707 independent   e=1e-02 angle 60.01 +- 0.02 need 60.00
+  g=0.707 independent   e=1e-04 angle 59.89 +- 0.08 need 60.00
+  g=0.707 memory H=.75  e=1e-02 angle 51.55 +- 0.02 need 51.43
+  g=0.707 memory H=.75  e=1e-04 angle 51.51 +- 0.07 need 51.43
+  g=0.707 memory H=.25  e=1e-02 angle 71.87 +- 0.04 need 72.00
+  g=0.707 memory H=.25  e=1e-04 angle 72.22 +- 0.15 need 72.00
+  g=0.707 pairs (+,-)   e=1e-02 angle 89.60 +- 0.01 need 90.00
+  g=0.707 pairs (+,-)   e=1e-04 angle 90.04 +- 0.00 need 90.00
+F. steps with memory: angle x ln(1/phi) growth, slope of cot(angle)
+  H=0.3 slope 0.2645 +- 0.0083 need 0.2728
+  H=0.5 slope 0.6438 +- 0.0063 need 0.6366
+  H=0.7 slope 1.4807 +- 0.0113 need 1.4854
+G. biased row q=5: turns thin out by p/(1-p) when the colour drops by sqrt 5, any p
+  p=0.65 ratios 1.864 +- 0.005, 1.865 +- 0.007 need 1.857
+  p=0.80 ratios 3.923 +- 0.009, 3.978 +- 0.022 need 4.000
+  p=0.90 ratios 7.313 +- 0.021, 9.491 +- 0.115 need 9.000

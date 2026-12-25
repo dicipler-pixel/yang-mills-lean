@@ -1,0 +1,60 @@
+single turned-over face: 0.331329 = 0.4540 of the wall
+
+[1] price curve, lazy pivot helper, N = 3000, 8 rows; also shown: least slowest swing of the helped rows
+  p=0.50 k0=0.05 wall: price 0.1102  (flip-every-down 0.50, ratio 0.220); hills per step 0.2713; least slowest 0.0500 wall
+  p=0.50 k0=0.10 wall: price 0.1414  (flip-every-down 0.50, ratio 0.283); hills per step 0.2749; least slowest 0.1000 wall
+  p=0.50 k0=0.15 wall: price 0.1795  (flip-every-down 0.50, ratio 0.359); hills per step 0.2739; least slowest 0.1500 wall
+  p=0.50 k0=0.20 wall: price 0.2102  (flip-every-down 0.50, ratio 0.420); hills per step 0.2954; least slowest 0.2000 wall
+  p=0.50 k0=0.25 wall: price 0.2256  (flip-every-down 0.50, ratio 0.451); hills per step 0.2695; least slowest 0.2500 wall
+  p=0.50 k0=0.30 wall: price 0.2553  (flip-every-down 0.50, ratio 0.511); hills per step 0.2403; least slowest 0.3000 wall
+  p=0.50 k0=0.35 wall: price 0.2892  (flip-every-down 0.50, ratio 0.578); hills per step 0.2089; least slowest 0.3500 wall
+  p=0.50 k0=0.40 wall: price 0.3232  (flip-every-down 0.50, ratio 0.646); hills per step 0.1725; least slowest 0.4000 wall
+  p=0.50 k0=0.44 wall: price 0.3671  (flip-every-down 0.50, ratio 0.734); hills per step 0.1304; least slowest 0.4400 wall
+  p=0.50 k0=0.45 wall: price 0.3914  (flip-every-down 0.50, ratio 0.783); hills per step 0.1074; least slowest 0.4500 wall
+  p=0.50 k0=0.46 wall: price 0.5021  (flip-every-down 0.50, ratio 1.004); hills per step 0.0003; least slowest 0.4650 wall
+  p=0.80 k0=0.05 wall: price 0.0025  (flip-every-down 0.20, ratio 0.012); hills per step 0.1634; least slowest 0.0501 wall
+  p=0.80 k0=0.10 wall: price 0.0089  (flip-every-down 0.20, ratio 0.045); hills per step 0.1611; least slowest 0.1001 wall
+  p=0.80 k0=0.15 wall: price 0.0172  (flip-every-down 0.20, ratio 0.086); hills per step 0.1588; least slowest 0.1500 wall
+  p=0.80 k0=0.20 wall: price 0.0347  (flip-every-down 0.20, ratio 0.174); hills per step 0.1642; least slowest 0.2000 wall
+  p=0.80 k0=0.25 wall: price 0.0408  (flip-every-down 0.20, ratio 0.204); hills per step 0.1599; least slowest 0.2508 wall
+  p=0.80 k0=0.30 wall: price 0.0581  (flip-every-down 0.20, ratio 0.290); hills per step 0.1406; least slowest 0.3013 wall
+  p=0.80 k0=0.35 wall: price 0.0640  (flip-every-down 0.20, ratio 0.320); hills per step 0.1377; least slowest 0.3500 wall
+  p=0.80 k0=0.40 wall: price 0.0758  (flip-every-down 0.20, ratio 0.379); hills per step 0.1192; least slowest 0.4001 wall
+  p=0.80 k0=0.44 wall: price 0.1027  (flip-every-down 0.20, ratio 0.513); hills per step 0.0981; least slowest 0.4400 wall
+  p=0.80 k0=0.45 wall: price 0.1164  (flip-every-down 0.20, ratio 0.582); hills per step 0.0822; least slowest 0.4501 wall
+  p=0.80 k0=0.46 wall: price 0.1980  (flip-every-down 0.20, ratio 0.990); hills per step 0.0001; least slowest 0.4694 wall
+  p=0.95 k0=0.05 wall: price 0.0000  (flip-every-down 0.05, ratio 0.000); hills per step 0.0479; least slowest 0.0763 wall
+  p=0.95 k0=0.10 wall: price 0.0001  (flip-every-down 0.05, ratio 0.002); hills per step 0.0465; least slowest 0.1363 wall
+  p=0.95 k0=0.15 wall: price 0.0006  (flip-every-down 0.05, ratio 0.012); hills per step 0.0463; least slowest 0.1721 wall
+  p=0.95 k0=0.20 wall: price 0.0027  (flip-every-down 0.05, ratio 0.053); hills per step 0.0473; least slowest 0.2129 wall
+  p=0.95 k0=0.25 wall: price 0.0022  (flip-every-down 0.05, ratio 0.043); hills per step 0.0476; least slowest 0.2538 wall
+  p=0.95 k0=0.30 wall: price 0.0042  (flip-every-down 0.05, ratio 0.084); hills per step 0.0459; least slowest 0.3426 wall
+  p=0.95 k0=0.35 wall: price 0.0054  (flip-every-down 0.05, ratio 0.108); hills per step 0.0458; least slowest 0.3512 wall
+  p=0.95 k0=0.40 wall: price 0.0074  (flip-every-down 0.05, ratio 0.147); hills per step 0.0441; least slowest 0.4009 wall
+  p=0.95 k0=0.44 wall: price 0.0103  (flip-every-down 0.05, ratio 0.206); hills per step 0.0399; least slowest 0.4405 wall
+  p=0.95 k0=0.45 wall: price 0.0126  (flip-every-down 0.05, ratio 0.252); hills per step 0.0365; least slowest 0.4507 wall
+  p=0.95 k0=0.46 wall: price 0.0483  (flip-every-down 0.05, ratio 0.966); hills per step 0.0001; least slowest 0.5205 wall
+
+[2] counter helper (kept integer = ups since the last down): allow a down only after m ups, and never two downs together
+  p=0.5 m= 1: price 0.1663; least slowest 0.0423 = 0.0580 wall
+  p=0.5 m= 2: price 0.2509; least slowest 0.1921 = 0.2632 wall
+  p=0.5 m= 3: price 0.3027; least slowest 0.2621 = 0.3592 wall
+  p=0.5 m= 5: price 0.3551; least slowest 0.3144 = 0.4308 wall
+  p=0.5 m= 8: price 0.3985; least slowest 0.3293 = 0.4513 wall
+  p=0.5 m=20: price 0.4507; least slowest 0.3313 = 0.4540 wall
+  p=0.95 m= 1: price 0.0025; least slowest 0.1514 = 0.2074 wall
+  p=0.95 m= 2: price 0.0047; least slowest 0.2365 = 0.3241 wall
+  p=0.95 m= 3: price 0.0058; least slowest 0.2895 = 0.3967 wall
+  p=0.95 m= 5: price 0.0100; least slowest 0.3188 = 0.4369 wall
+  p=0.95 m= 8: price 0.0146; least slowest 0.3298 = 0.4520 wall
+  p=0.95 m=20: price 0.0252; least slowest 0.3313 = 0.4540 wall
+
+[3] the 4_memory goal on this row (door open at k0): kept ratio gamma = beta/alpha, one flip a step
+  k=0.3 wall p=0.5: ln(1/T) after 2000 faces: home -0.402 (price 0.497), out -3070 (price 0.498), no helper -1048
+  k=0.3 wall p=0.95: ln(1/T) after 2000 faces: home -0.402 (price 0.498), out -3070 (price 0.047), no helper -2626
+  k=0.5 wall p=0.5: ln(1/T) after 2000 faces: home -0.087 (price 0.504), out -2789 (price 0.497), no helper -1017
+  k=0.5 wall p=0.95: ln(1/T) after 2000 faces: home -0.087 (price 0.497), out -2789 (price 0.048), no helper -2263
+  k=0.9 wall p=0.5: ln(1/T) after 2000 faces: home -1396.600 (price 0.494), out -2292 (price 0.500), no helper -1540
+  k=0.9 wall p=0.95: ln(1/T) after 2000 faces: home -1396.600 (price 0.946), out -2292 (price 0.499), no helper -1529
+  k=1.2 wall p=0.5: ln(1/T) after 2000 faces: home -1.054 (price 0.497), out -2345 (price 0.502), no helper -1606
+  k=1.2 wall p=0.95: ln(1/T) after 2000 faces: home -1.054 (price 0.205), out -2345 (price 0.501), no helper -236

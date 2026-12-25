@@ -1,0 +1,20 @@
+v=0.5 M=(0.4 + 0.27j)  Delta/formula-1 = (6.71e-30 + 8.99e-31j)  tube winds round 0,-v/w,-w/v: 0.0 0.0 0.0
+   five levels from loop integrals, worst miss 1.29e-28  bookkeeping 0 (0.0 + 3.14j) (1, 1)
+   corners 500  polygon turn against exp(integral): circle 4.76e-05  tube 1.27e-04
+   corners 1000  polygon turn against exp(integral): circle 1.19e-05  tube 3.17e-05
+   corners 2000  polygon turn against exp(integral): circle 2.98e-06  tube 7.93e-06
+v=0.35 M=(0.25 + 0.3j)  Delta/formula-1 = (1.77e-30 + 1.26e-31j)  tube winds round 0,-v/w,-w/v: 0.0 0.0 0.0
+   five levels from loop integrals, worst miss 3.23e-29  bookkeeping 0 (0.0 + 3.14j) (1, 1)
+   corners 500  polygon turn against exp(integral): circle 4.34e-05  tube 1.87e-04
+   corners 1000  polygon turn against exp(integral): circle 1.09e-05  tube 4.68e-05
+   corners 2000  polygon turn against exp(integral): circle 2.71e-06  tube 1.17e-05
+v=0.6 M=(-0.3 + 0.2j)  Delta/formula-1 = (3.94e-31 - 3.28e-31j)  tube winds round 0,-v/w,-w/v: 0.0 0.0 0.0
+   five levels from loop integrals, worst miss 1.27e-29  bookkeeping 0.5 (0.0 + 3.14j) (-1, -1)
+   corners 500  polygon turn against exp(integral): circle 5.31e-05  tube 6.83e-05
+   corners 1000  polygon turn against exp(integral): circle 1.33e-05  tube 1.71e-05
+   corners 2000  polygon turn against exp(integral): circle 3.32e-06  tube 4.27e-06
+v=0.45 M=(0.6 + 0.1j)  Delta/formula-1 = (7.89e-31 - 7.04e-32j)  tube winds round 0,-v/w,-w/v: 0.0 1.0 0.0
+   five levels from loop integrals, worst miss 1.6e-29  bookkeeping 0 0 (1, 1)
+   corners 500  polygon turn against exp(integral): circle 3.77e-05  tube 2.08e-04
+   corners 1000  polygon turn against exp(integral): circle 9.42e-06  tube 5.20e-05
+   corners 2000  polygon turn against exp(integral): circle 2.35e-06  tube 1.30e-05
