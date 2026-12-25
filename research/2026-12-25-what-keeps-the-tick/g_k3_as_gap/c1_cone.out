@@ -1,0 +1,14 @@
+box n=2 dim=2  M/points=1.0000  n/2=1.0000 (odd: (n^2-1)/2n=0.7500)
+box n=3 dim=2  M/points=1.3333  n/2=1.5000 (odd: (n^2-1)/2n=1.3333)
+box n=4 dim=2  M/points=2.0000  n/2=2.0000 (odd: (n^2-1)/2n=1.8750)
+box n=6 dim=2  M/points=3.0000  n/2=3.0000 (odd: (n^2-1)/2n=2.9167)
+box n=8 dim=2  M/points=4.0000  n/2=4.0000 (odd: (n^2-1)/2n=3.9375)
+box n=2 dim=3  M/points=1.0000  n/2=1.0000 (odd: (n^2-1)/2n=0.7500)
+box n=3 dim=3  M/points=1.3333  n/2=1.5000 (odd: (n^2-1)/2n=1.3333)
+box n=4 dim=3  M/points=2.0000  n/2=2.0000 (odd: (n^2-1)/2n=1.8750)
+box n=2 dim=4  M/points=1.0000  n/2=1.0000 (odd: (n^2-1)/2n=0.7500)
+box n=3 dim=4  M/points=1.3333  n/2=1.5000 (odd: (n^2-1)/2n=1.3333)
+open sheet 2 x 2 points: h = 1.00000 (N=1, D=1)   2/n = 1.00000  2n/(n^2-1) = 1.33333
+open sheet 3 x 3 points: h = 1.00000 (N=1, D=1)   2/n = 0.66667  2n/(n^2-1) = 0.75000
+open sheet 4 x 4 points: h = 0.50000 (N=1, D=2)   2/n = 0.50000  2n/(n^2-1) = 0.53333
+open sheet 5 x 5 points: h = 0.50000 (N=1, D=2)   2/n = 0.40000  2n/(n^2-1) = 0.41667

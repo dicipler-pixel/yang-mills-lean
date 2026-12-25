@@ -1,0 +1,4 @@
+beta=0.1: tick L=1,2,3,4: [4.       3.941824 3.912673 3.900603]  bulk 4(1-tanh 2beta)=3.210499  pair law 1-6c'
+beta=0.5: tick L=1,2,3,4: [4.       3.125418 2.670091 2.478027]  bulk 4(1-tanh 2beta)=0.953623  pair law 1-6c'
+beta=1.0: tick L=1,2,3,4: [4.       2.409313 1.581948 1.222767]  bulk 4(1-tanh 2beta)=0.143890  pair law 1-6c'
+beta=1.5: tick L=1,2,3,4: [4.       2.145848 1.201183 0.798187]  bulk 4(1-tanh 2beta)=0.019781  pair law 1-6c'

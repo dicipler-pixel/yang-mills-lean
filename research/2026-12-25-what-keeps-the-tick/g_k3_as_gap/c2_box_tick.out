@@ -1,0 +1,5 @@
+4 2/n=0.5000  slowest tick=1.0824  tick*n=4.3296 (pi*sqrt2=4.4429)
+8 2/n=0.2500  slowest tick=0.5518  tick*n=4.4144 (pi*sqrt2=4.4429)
+16 2/n=0.1250  slowest tick=0.2772  tick*n=4.4357 (pi*sqrt2=4.4429)
+32 2/n=0.0625  slowest tick=0.1388  tick*n=4.4411 (pi*sqrt2=4.4429)
+64 2/n=0.0312  slowest tick=0.0694  tick*n=4.4424 (pi*sqrt2=4.4429)

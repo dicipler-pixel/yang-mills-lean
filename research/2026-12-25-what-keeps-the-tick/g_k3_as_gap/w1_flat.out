@@ -1,0 +1,8 @@
+flat dim 2 L=6 doors 108 triangles 72 | per door 2.00 zero 2 floor 0.35425 per tri 0.17712  L^2*floor 12.753
+flat dim 2 L=12 doors 432 triangles 288 | per door 2.00 zero 2 floor 0.09069 per tri 0.04534  L^2*floor 13.059
+flat dim 2 L=24 doors 1728 triangles 1152 | per door 2.00 zero 2 floor 0.02280 per tri 0.01140  L^2*floor 13.134
+flat dim 2 L=40 doors 4800 triangles 3200 | per door 2.00 zero 2 floor 0.00822 per tri 0.00411  L^2*floor 13.150
+flat dim 3 L=4 doors 384 triangles 512 | per door 4.00 zero 3 floor 0.83772 per tri 0.20943  L^2*floor 13.404
+flat dim 3 L=6 doors 1296 triangles 1728 | per door 4.00 zero 3 floor 0.39445 per tri 0.09861  L^2*floor 14.200
+flat dim 3 L=8 doors 3072 triangles 4096 | per door 4.00 zero 3 floor 0.22606 per tri 0.05651  L^2*floor 14.468
+flat dim 3 L=10 doors 6000 triangles 8000 | per door 4.00 zero 3 floor 0.14590 per tri 0.03647  L^2*floor 14.590

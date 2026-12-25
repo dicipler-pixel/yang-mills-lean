@@ -1,0 +1,13 @@
+q=triangles at a door; zero modes; floor of misfit/|A|^2; per triangle (/q); promise 1-2/sqrt q
+tight q=3 c=4 points 19683 doors 177147 triangles 177147 | per door 3.00 zero 6 floor nan per tri nan promise -0.1547  324s [-7.31344957e-14 -9.36429371e-15 -8.44399511e-15 -5.15616608e-15]
+tight q=5 c=3 points 9375 doors 234375 triangles 390625 | per door 5.00 zero 0 floor 0.52786 per tri 0.10557 promise 0.1056  71s [0.52786405 0.52786405 0.82897021 0.82897021]
+tight q=2 c=6 points 24576 doors 98304 triangles 65536 | per door 2.00 zero 6 floor nan per tri nan promise -0.4142  138s [-6.18005933e-15 -4.36566780e-15 -3.22813326e-15 -9.96202526e-16]
+tight q=7 c=2 points 1029 doors 50421 triangles 117649 | per door 7.00 zero 0 floor 2.07428 per tri 0.29633 promise 0.2441  22s [2.07427912 2.07427912 2.07427912 2.07427912]
+flat dim 2 L=6 doors 108 | per door 2.00 zero 2 floor 0.35425 per tri 0.17712  L^2*floor 12.753 [-6.85930970e-16 -1.95536753e-16  3.54248689e-01  3.54248689e-01]
+flat dim 2 L=12 doors 432 | per door 2.00 zero 2 floor 0.09069 per tri 0.04534  L^2*floor 13.059 [8.22299229e-16 4.09051915e-15 9.06870888e-02 9.06870888e-02]
+flat dim 2 L=24 doors 1728 | per door 2.00 zero 2 floor 0.02280 per tri 0.01140  L^2*floor 13.134 [6.57463183e-16 1.16659855e-15 2.28027769e-02 2.28027769e-02]
+flat dim 2 L=48 doors 6912 | per door 2.00 zero 2 floor 0.00571 per tri 0.00285  L^2*floor 13.153 [-1.37455367e-15  1.34731377e-15  5.70885759e-03  5.70885759e-03]
+flat dim 3 L=4 doors 384 | per door 4.00 zero 3 floor 0.83772 per tri 0.20943  L^2*floor 13.404 [-5.19230568e-16 -5.09751245e-16 -1.93253082e-16  8.37722340e-01]
+flat dim 3 L=6 doors 1296 | per door 4.00 zero 3 floor 0.39445 per tri 0.09861  L^2*floor 14.200 [-3.47069647e-15 -1.05383800e-15  7.78457086e-16  3.94448725e-01]
+flat dim 3 L=8 doors 3072 | per door 4.00 zero 3 floor 0.22606 per tri 0.05651  L^2*floor 14.468 [-2.84067921e-15 -1.55440861e-15  3.54316271e-17  2.26057673e-01]
+flat dim 3 L=12 doors 10368 | per door 4.00 zero 3 floor 0.10178 per tri 0.02544  L^2*floor 14.656 [-2.83175195e-15 -6.51243709e-16  4.44118110e-15  1.01775735e-01]

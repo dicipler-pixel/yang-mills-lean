@@ -1,0 +1,5 @@
+spin 1/2, drop pair spin 1 (ferromagnet = plain ladder) -> cosines (value: how many): {0.5: 2, 1.0: 4}
+spin 1, drop pair spin 2 (AKLT) -> cosines (value: how many): {0.166667: 3, 0.5: 5, 1.0: 7}
+spin 3/2, drop pair spin 3 -> cosines (value: how many): {0.05: 4, 0.2: 6, 0.5: 8, 1.0: 10}
+spin 2, drop pair spin 4 -> cosines (value: how many): {0.014286: 5, 0.071429: 7, 0.214286: 9, 0.5: 11, 1.0: 13}
+spin 1/2, drop the singlet: [0.5 0.5]

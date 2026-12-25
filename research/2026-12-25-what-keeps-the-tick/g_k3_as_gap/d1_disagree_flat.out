@@ -1,0 +1,36 @@
+kind, strength a, L, price per triangle, floor(turn only), floor(true)
+agree     a=0.2 L= 4 price 0.00000 turn-only 0.00000  true 0.00000
+agree     a=0.2 L= 8 price 0.00000 turn-only -0.00000  true -0.00000
+agree     a=0.2 L=12 price 0.00000 turn-only -0.00000  true -0.00000
+agree     a=0.2 L=16 price 0.00000 turn-only 0.00000  true 0.00000
+agree     a=0.4 L= 4 price 0.00000 turn-only -0.00000  true -0.00000
+agree     a=0.4 L= 8 price 0.00000 turn-only -0.00000  true -0.00000
+agree     a=0.4 L=12 price 0.00000 turn-only -0.00000  true -0.00000
+agree     a=0.4 L=16 price 0.00000 turn-only -0.00000  true -0.00000
+agree     a=0.8 L= 4 price 0.00000 turn-only -0.00000  true -0.00000
+agree     a=0.8 L= 8 price 0.00000 turn-only -0.00000  true -0.00000
+agree     a=0.8 L=12 price 0.00000 turn-only -0.00000  true -0.00000
+agree     a=0.8 L=16 price 0.00000 turn-only -0.00000  true -0.00000
+disagree  a=0.2 L= 4 price 0.03126 turn-only 0.00457  true -0.09612
+disagree  a=0.2 L= 8 price 0.03126 turn-only 0.00457  true -0.09612
+disagree  a=0.2 L=12 price 0.03126 turn-only 0.00457  true -0.09612
+disagree  a=0.2 L=16 price 0.03126 turn-only 0.00228  true -0.09612
+disagree  a=0.4 L= 4 price 0.11985 turn-only 0.02459  true -0.37223
+disagree  a=0.4 L= 8 price 0.11985 turn-only 0.01317  true -0.37223
+disagree  a=0.4 L=12 price 0.11985 turn-only 0.00737  true -0.37223
+disagree  a=0.4 L=16 price 0.11985 turn-only 0.00812  true -0.37223
+disagree  a=0.8 L= 4 price 0.40830 turn-only 0.10197  true -1.31113
+disagree  a=0.8 L= 8 price 0.40830 turn-only 0.08875  true -1.31113
+disagree  a=0.8 L=12 price 0.40830 turn-only 0.07024  true -1.31113
+disagree  a=0.8 L=16 price 0.40830 turn-only 0.06920  true -1.31113
+random    a=0.2 L= 4 price 0.05268 turn-only 0.00188  true -0.12430
+random    a=0.2 L= 8 price 0.05765 turn-only 0.00112  true -0.13434
+random    a=0.2 L=12 price 0.05412 turn-only 0.00104  true -0.12683
+random    a=0.2 L=16 price 0.05814 turn-only 0.00113  true -0.12901
+random    a=0.4 L= 4 price 0.22606 turn-only 0.00897  true -0.61461
+random    a=0.4 L= 8 price 0.21547 turn-only 0.01501  true -0.58314
+random    a=0.4 L=12 price 0.22480 turn-only 0.01739  true -0.68559
+random    a=0.4 L=16 price 0.22392 turn-only 0.01655  true -0.65313
+random    a=0.8 L= 4 price 0.64313 turn-only 0.05830  true -2.51850
+random    a=0.8 L= 8 price 0.68491 turn-only 0.06583  true -2.83330
+random    a=0.8 L=12 price 0.64203 turn-only 0.05615  true -3.13004

@@ -1,0 +1,14 @@
+k=4 x=0.01  tick 1.4999 (cut lower) 1.4999 (cut higher, 893 states)   small-swing 0.1414
+k=4 x=1     tick 1.3603 (cut lower) 1.3603 (cut higher, 893 states)   small-swing 1.4142
+k=4 x=2     tick 1.6801 (cut lower) 1.6801 (cut higher, 893 states)   small-swing 2.0000
+k=4 x=4     tick 2.4057 (cut lower) 2.4057 (cut higher, 893 states)   small-swing 2.8284
+k=4 x=8     tick 3.5850 (cut lower) 3.5849 (cut higher, 893 states)   small-swing 4.0000
+k=4 x=16    tick 5.2632 (cut lower) 5.2559 (cut higher, 893 states)   small-swing 5.6569
+k=4 x=32    tick 7.7587 (cut lower) 7.6217 (cut higher, 893 states)   small-swing 8.0000
+k=5 x=0.01  tick 1.4999 (cut lower) 1.4999 (cut higher, 15851 states)   small-swing 0.1291
+k=5 x=1     tick 1.0976 (cut lower) 1.0976 (cut higher, 15851 states)   small-swing 1.2910
+k=5 x=2     tick 1.4572 (cut lower) 1.4564 (cut higher, 15851 states)   small-swing 1.8257
+k=5 x=4     tick 2.1749 (cut lower) 2.1522 (cut higher, 15851 states)   small-swing 2.5820
+k=5 x=8     tick 3.5201 (cut lower) 3.3256 (cut higher, 15851 states)   small-swing 3.6515
+k=5 x=16    tick 6.1417 (cut lower) 5.4511 (cut higher, 15851 states)   small-swing 5.1640
+k=5 x=32    tick 11.4040 (cut lower) 9.7011 (cut higher, 15851 states)   small-swing 7.3030

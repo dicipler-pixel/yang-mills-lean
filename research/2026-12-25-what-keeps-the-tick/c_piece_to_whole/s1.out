@@ -1,0 +1,42 @@
+--- A. two projectors: tick of P+Q is 1 - c, c = cos(angle) (price sin^2 = 1 - c^2)
+angle  80  c=0.173648  tick=0.826352  1-c=0.826352  kernel 1
+angle  60  c=0.500000  tick=0.500000  1-c=0.500000  kernel 1
+angle  45  c=0.707107  tick=0.292893  1-c=0.292893  kernel 1
+angle  20  c=0.939693  tick=0.060307  1-c=0.060307  kernel 1
+--- B. leaning ladder: P_i on direction (e_i - q e_{i+1})/sqrt(1+q^2). c = q/(1+q^2) = 1/(2 cosh t), t = ln q
+q=1.0 c=0.50000 piece law 1-2c=0.000000 | open tick L=8,32,128,512: [0.060307 0.004528 0.000297 0.000019] | ring 512 lowest two: [-0.        0.000075]
+q=1.1 c=0.49774 piece law 1-2c=0.004525 | open tick L=8,32,128,512: [0.064559 0.009032 0.00482  0.004544] | ring 512 lowest two: [0.004525 0.0046  ]
+q=1.5 c=0.46154 piece law 1-2c=0.076923 | open tick L=8,32,128,512: [0.132591 0.081103 0.077197 0.07694 ] | ring 512 lowest two: [0.076923 0.076993]
+q=2.0 c=0.40000 piece law 1-2c=0.200000 | open tick L=8,32,128,512: [0.248246 0.203622 0.200237 0.200015] | ring 512 lowest two: [0.2     0.20006]
+q=3.0 c=0.30000 piece law 1-2c=0.400000 | open tick L=8,32,128,512: [0.436184 0.402717 0.400178 0.400011] | ring 512 lowest two: [0.4      0.400045]
+--- C. the tie q = 1 (plain ladder, c = 1/2 exactly): piece tick against the numbers it must beat
+ m  eps_m      1/m (mine)   6/((m+1)(m+2)) (KNOWN Gosset-Mozgunov)   eps_m/GM
+    2 5.000000e-01 5.000000e-01 5.000000e-01   1.00000
+    3 2.928932e-01 3.333333e-01 3.000000e-01   0.97631
+    5 1.339746e-01 2.000000e-01 1.428571e-01   0.93782
+   10 4.050703e-02 1.000000e-01 4.545455e-02   0.89115
+   20 1.116917e-02 5.000000e-02 1.298701e-02   0.86003
+   50 1.896671e-03 2.000000e-02 2.262443e-03   0.83833
+  200 1.221431e-04 5.000000e-03 1.477760e-04   0.82654
+ 1000 4.924943e-06 1.000000e-03 5.982042e-06   0.82329
+ limit of last column: pi^2/12 = 0.8224670334241132
+--- D. how big a piece the leaning ladder needs, per lean (first m with eps_m > 1/m), and bound vs truth
+q=1.02 true tick=0.000196 corr length 1/ln q=50.50 first passing m=(2, np.float64(0.5000980199960794), np.float64(0.00019603999215878076))
+q=1.05 true tick=0.001189 corr length 1/ln q=20.50 first passing m=(2, np.float64(0.5005945303210464), np.float64(0.0011890606420927874))
+q=1.1 true tick=0.004525 corr length 1/ln q=10.49 first passing m=(2, np.float64(0.502262443438914), np.float64(0.004524886877828038))
+q=1.2 true tick=0.016393 corr length 1/ln q=5.48 first passing m=(2, np.float64(0.5081967213114753), np.float64(0.016393442622950616))
+q=1.5 true tick=0.076923 corr length 1/ln q=2.47 first passing m=(2, np.float64(0.5384615384615382), np.float64(0.07692307692307643))
+--- E. AKLT (spin 1, drop total spin 2 on each neighbour pair): open pieces and rings
+open piece m=1 projectors: eps=1.000000 must beat 1/m=1.000000 -> ring bound nan
+open piece m=2 projectors: eps=0.500000 must beat 1/m=0.500000 -> ring bound -0.000000
+open piece m=3 projectors: eps=0.448956 must beat 1/m=0.333333 -> ring bound 0.173434
+open piece m=4 projectors: eps=0.413240 must beat 1/m=0.250000 -> ring bound 0.217653
+open piece m=5 projectors: eps=0.398451 must beat 1/m=0.200000 -> ring bound 0.248064
+open piece m=6 projectors: eps=0.386595 must beat 1/m=0.166667 -> ring bound 0.263914
+ring N=4: lowest [-0.        0.333333  0.333333]
+ring N=5: lowest [0.       0.453957 0.453957]
+ring N=6: lowest [0.       0.347866 0.347866]
+ring N=7: lowest [-0.        0.401725  0.401725]
+ring N=8: lowest [-0.        0.349849  0.349849]
+ring N=9: lowest [0.       0.381219 0.381219]
+AKLT neighbour overlap c = 1 - eps_2 = 0.5000000000000001  angle deg 59.99999999999999

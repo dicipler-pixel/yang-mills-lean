@@ -1,0 +1,24 @@
+--- A. leaning sheet (square mesh, each edge drops direction e_i - q e_j)
+q=1.0: true tick torus 24x24 lowest two [0.       0.034074] formula 2(1-2c)=0.000000 | pair test 1-sum c = -2.0000 | star tick 0.500000 must beat 0.5 -> bound -0.0000
+q=1.2: true tick torus 24x24 lowest two [0.032787 0.066302] formula 2(1-2c)=0.032787 | pair test 1-sum c = -1.9672 | star tick 0.409836 must beat 0.5 -> bound -0.1803
+q=2.0: true tick torus 24x24 lowest two [0.4      0.427259] formula 2(1-2c)=0.400000 | pair test 1-sum c = -1.6000 | star tick 0.200000 must beat 0.5 -> bound -0.6000
+q=3.0: true tick torus 24x24 lowest two [0.8      0.820445] formula 2(1-2c)=0.800000 | pair test 1-sum c = -1.2000 | star tick 0.100000 must beat 0.5 -> bound -0.8000
+--- B. overlap of two neighbouring heat-bath steps, Ising pair with fields a,b from the rest: c = |corr|, sup at a=b=0
+beta=0.2: sup over fields 0.197375  tanh beta 0.197375
+beta=0.5: sup over fields 0.462117  tanh beta 0.462117
+beta=1.0: sup over fields 0.761594  tanh beta 0.761594
+ piece law (pairs): tick >= 1 - g tanh(beta). dies at beta* = artanh(1/g):
+  Ising chain                              g= 2 beta*=0.5493   where order really sets in: none (true tick 1 - tanh 2beta > 0 always)
+  Ising square sheet                       g= 4 beta*=0.2554   where order really sets in: 0.4407
+  Ising cubic                              g= 6 beta*=0.1682   where order really sets in: 0.2217
+  Z2 gauge sheet (links sharing a face)    g= 6 beta*=0.1682   where order really sets in: none
+  Z2 gauge 3D                              g=12 beta*=0.0835   where order really sets in: 0.7613
+  Z2 gauge 4D                              g=18 beta*=0.0556   where order really sets in: 0.4407
+--- C. Ising chain heat bath, open piece of m sites, ends frozen in the worst way: first beta where eps_m <= 1/m
+m= 2: passes up to beta=3.0000; true tick there 1-tanh(2beta)=0.00001; m*true=0.000
+m= 3: passes up to beta=0.8814; true tick there 1-tanh(2beta)=0.05719; m*true=0.172
+m= 4: passes up to beta=0.8185; true tick there 1-tanh(2beta)=0.07295; m*true=0.292
+m= 6: passes up to beta=0.8111; true tick there 1-tanh(2beta)=0.07507; m*true=0.450
+m= 8: passes up to beta=0.8335; true tick there 1-tanh(2beta)=0.06884; m*true=0.551
+m=10: passes up to beta=0.8606; true tick there 1-tanh(2beta)=0.06200; m*true=0.620
+--- D. Z2 gauge sheet, heat bath on links, open L x L faces, gauge-invariant (face) sector. EXACT one-face rate 4(1 - tanh 2beta)

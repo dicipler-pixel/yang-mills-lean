@@ -43,3 +43,6 @@
 
 ## 24 December 2026, evening: atlas play
 Went around the problem instead of at it. Eight players, four breakers, all 207 atlas cards read. Record in `../2026-12-24-atlas-play/README.md`. Nothing in THEOREM.md changes. Kept from it for this problem: doors that disagree hold a floor under the misfit but do not hold the slowest tick up, in the small classical sheet tried.
+
+## 25 December 2026: what keeps the tick
+Went around the problem again. Record in `../2026-12-25-what-keeps-the-tick/README.md`. Nothing in THEOREM.md changes. The swap round was cut off, so nothing from it is used here yet.

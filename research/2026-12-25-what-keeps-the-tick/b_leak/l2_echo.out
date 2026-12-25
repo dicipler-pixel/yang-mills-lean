@@ -1,0 +1,10 @@
+control: field tilt 0 (countable, solvable): expect lam=1
+3 [1.         1.         0.35679008]
+4 [1.         1.         0.94231498]
+5 [1.         0.99199312 0.99199093]
+TILTED: J .7 hx .9 hz .8, by width r and turn k
+2 [np.float64(0.81898), np.float64(0.65075), np.float64(0.58418), np.float64(0.56293)] 0.5
+3 [np.float64(0.6899), np.float64(0.69838), np.float64(0.54669), np.float64(0.73507)] 0.6
+4 [np.float64(0.56385), np.float64(0.61122), np.float64(0.58676), np.float64(0.56972)] 0.9
+5 [np.float64(0.57562), np.float64(0.57565), np.float64(0.57172), np.float64(0.5402)] 4.2
+6 [np.float64(0.51043), np.float64(0.55071), np.float64(0.56455), np.float64(0.51104)] 27.5

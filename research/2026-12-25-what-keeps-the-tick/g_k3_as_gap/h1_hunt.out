@@ -1,0 +1,18 @@
+0.0s N=190 D=30 ratio 6.333333 excess 1.000000 : fc02 2f9 fc00 fc02 e002 e602 2 2 0 4422 22d d d 3d 23d 3d
+0.0s N=180 D=29 ratio 6.206897 excess 0.873563 : fc02 2f9 fc00 fc02 e402 e002 2 2 0 4402 21d d d 3d 23d 3d
+2.7s N=166 D=30 ratio 5.533333 excess 0.200000 : fc00 fe00 fc00 fc00 e000 e000 0 0 4000 2 f f f 3f 13f 3f
+8.1s N=204 D=38 ratio 5.368421 excess 0.035088 : 0 c54 b0c2 bcc0 a0a2 9c50 32e e1c 8c40 a0c0 21aa 21aa 2c e1c 0 33c
+S=3N-16D even always; better than 102/19 means S=0, or S=2 (D=1 mod 3, D>=22), or S=4 with D>=41
+runs 62 moves 1228078 best 5.368421 ; 102/19=5.368421
+5.36842 N=204 D=38 seen 7
+5.40000 N=162 D=30 seen 1
+5.41935 N=168 D=31 seen 1
+5.47368 N=208 D=38 seen 1
+5.51351 N=204 D=37 seen 28
+5.52632 N=210 D=38 seen 3
+5.53333 N=166 D=30 seen 11
+5.56757 N=206 D=37 seen 139
+5.58621 N=162 D=29 seen 1
+5.60000 N=168 D=30 seen 25
+5.61111 N=202 D=36 seen 2
+5.61290 N=174 D=31 seen 2

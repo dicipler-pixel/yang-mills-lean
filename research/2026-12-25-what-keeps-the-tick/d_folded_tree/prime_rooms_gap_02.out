@@ -1,0 +1,24 @@
+selberg 101 0.131833
+selberg 211 0.093658
+selberg 401 0.09054
+selberg 809 0.086588
+selberg 1601 0.078569
+selberg 3203 0.075086
+selberg 6421 0.07229
+selberg 12809 0.072332
+selberg 25601 0.071878
+selberg 51203 0.071847
+selberg 102407 0.070934
+affine2x 101 0.35373
+affine2x 401 0.193982
+affine2x 1601 0.120407
+affine2x 6421 0.08141
+affine2x 25601 0.058592
+affine2x 102407 0.044108
+LPS q=5 13 rooms 2184 doors 6 gap 1.750279 Ramanujan floor 1.527864
+LPS q=5 17 rooms 4896 doors 6 gap 1.691081 Ramanujan floor 1.527864
+LPS q=5 29 rooms 12180 doors 6 gap 1.557984 Ramanujan floor 1.527864
+LPS q=5 37 rooms 50616 doors 6 gap 1.558829 Ramanujan floor 1.527864
+LPS q=5 41 rooms 34440 doors 6 gap 1.594875 Ramanujan floor 1.527864
+LPS q=5 53 rooms 148824 doors 6 gap 1.545181 Ramanujan floor 1.527864
+LPS q=5 61 rooms 113460 doors 6 gap 1.588394 Ramanujan floor 1.527864

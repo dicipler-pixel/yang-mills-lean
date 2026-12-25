@@ -1,0 +1,6 @@
+p, median tick, mean size 2^K (exact, None = endless), exact slowest-tick exponent of sheet: min(1, 2 ln2/|ln(1-p)|)
+1.0 0.0625 16.0 sampled mean 16 slowest K at log2 L=6,10,14,18,30,60 [np.float64(4.0), np.float64(4.0), np.float64(4.0), np.float64(4.0), np.float64(4.0), np.float64(4.0)] exponent 0
+0.9 0.0625 25.62890625 sampled mean 25.65 slowest K at log2 L=6,10,14,18,30,60 [np.float64(6.0), np.float64(10.0), np.float64(14.0), np.float64(17.24), np.float64(25.03), np.float64(43.84)] exponent 0.6021
+0.8 0.03125 50.56790123456789 sampled mean 50.33 slowest K at log2 L=6,10,14,18,30,60 [np.float64(6.0), np.float64(10.0), np.float64(14.0), np.float64(18.0), np.float64(30.0), np.float64(60.0)] exponent 0.8614
+0.6 0.015625 1296.0000000000007 sampled mean 1069 slowest K at log2 L=6,10,14,18,30,60 [np.float64(6.0), np.float64(10.0), np.float64(14.0), np.float64(18.0), np.float64(30.0), np.float64(60.0)] exponent 1
+0.4 0.001953125 None sampled mean 1.902e+08 slowest K at log2 L=6,10,14,18,30,60 [np.float64(6.0), np.float64(10.0), np.float64(14.0), np.float64(18.0), np.float64(30.0), np.float64(60.0)] exponent 1

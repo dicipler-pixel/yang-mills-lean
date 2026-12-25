@@ -1,0 +1,10 @@
+three dir, cap 1  lam 1    tick at 8, 16, 32: 0.60958 0.57328 0.55995   ratio 0.940 0.977   dropped 2e-12   10 s
+three dir, cap 1  lam 2    tick at 8, 16, 32: 0.53533 0.46033 0.42613   ratio 0.860 0.926   dropped 2e-09   22 s
+three dir, cap 1  lam 3    tick at 8, 16, 32: 0.56825 0.46092 0.40598   ratio 0.811 0.881   dropped 1e-08   41 s
+three dir, cap 1  lam 6    tick at 8, 16, 32: 0.80106 0.60999 0.50031   ratio 0.761 0.820   dropped 8e-08   66 s
+three dir, cap 1  lam 20   tick at 8, 16, 32: 2.12482 1.56136 1.21665   ratio 0.735 0.779   dropped 2e-07   94 s
+two dir, cap 1    lam 1    tick at 8, 16, 32: 0.13806 0.08179 0.04944   ratio 0.592 0.604   dropped 7e-10   106 s
+two dir, cap 1    lam 2    tick at 8, 16, 32: 0.16607 0.08957 0.04675   ratio 0.539 0.522   dropped 4e-09   118 s
+two dir, cap 1    lam 3    tick at 8, 16, 32: 0.21666 0.11664 0.06066   ratio 0.538 0.520   dropped 5e-09   130 s
+two dir, cap 1    lam 6    tick at 8, 16, 32: 0.38297 0.20742 0.10842   ratio 0.542 0.523   dropped 7e-09   144 s
+TIMEOUT

@@ -1,0 +1,11 @@
+k=3 circle lowest ratio 2.48803  k/3=1.0000 k=3  N=0.5000 D=0.2010  triangles full turned/closed/between 0/0/1
+k=3 SU(2)  lowest ratio 1.35007  k/3=1.0000 k=3  N=0.9999 D=0.7406  triangles full turned/closed/between 1/0/0
+k=4 circle lowest ratio 1.47157  k/3=1.3333 k=4  N=1.9991 D=1.3585  triangles full turned/closed/between 0/0/4
+k=4 SU(2)  lowest ratio 1.61594  k/3=1.3333 k=4  N=2.0096 D=1.2436  triangles full turned/closed/between 0/0/4
+k=5 circle lowest ratio 2.20321  k/3=1.6667 k=5  N=4.8135 D=2.1848  triangles full turned/closed/between 0/0/10
+k=5 SU(2)  lowest ratio 2.27487  k/3=1.6667 k=5  N=4.9924 D=2.1946  triangles full turned/closed/between 0/0/10
+k=6 circle lowest ratio 2.32776  k/3=2.0000 k=6  N=7.3033 D=3.1375  triangles full turned/closed/between 0/0/20
+k=6 SU(2)  lowest ratio 2.13669  k/3=2.0000 k=6  N=6.1109 D=2.8600  triangles full turned/closed/between 0/0/20
+k=7 circle lowest ratio 2.73532  k/3=2.3333 k=7  N=12.6394 D=4.6208  triangles full turned/closed/between 1/0/34
+k=7 SU(2)  lowest ratio 3.26600  k/3=2.3333 k=7  N=15.6104 D=4.7797  triangles full turned/closed/between 0/0/35
+k=8 circle lowest ratio 3.84023  k/3=2.6667 k=8  N=27.9513 D=7.2785  triangles full turned/closed/between 11/6/39

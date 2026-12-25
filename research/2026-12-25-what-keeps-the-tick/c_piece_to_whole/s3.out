@@ -1,0 +1,6 @@
+Ising chain          g= 2 other neighbours k=1: pair law alive for beta < 5.9750; c' at beta=0.2,1,5: 0.1900 0.4820 0.5000
+Ising square sheet   g= 4 other neighbours k=3: pair law alive for beta < 0.2700; c' at beta=0.2,1,5: 0.1900 0.4820 nan
+Ising cubic          g= 6 other neighbours k=5: pair law alive for beta < 0.1700; c' at beta=0.2,1,5: 0.1900 0.4820 nan
+Z2 gauge sheet       g= 6 other neighbours k=1: pair law alive for beta < 0.1700; c' at beta=0.2,1,5: 0.1900 0.4820 0.5000
+Z2 gauge 3D          g=12 other neighbours k=3: pair law alive for beta < 0.0800; c' at beta=0.2,1,5: 0.1900 0.4820 nan
+Z2 gauge 4D          g=18 other neighbours k=5: pair law alive for beta < 0.0550; c' at beta=0.2,1,5: 0.1900 0.4820 nan
