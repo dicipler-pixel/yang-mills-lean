@@ -1,0 +1,53 @@
+wall height V(pi/L)-V(0); times L; period check V(2pi/L)-V(0)
+2 8 0.199798 1.5984 0.0e+00
+2 16 0.099338 1.5894 0.0e+00
+2 32 0.049604 1.5873 0.0e+00
+2 64 0.024794 1.5868 0.0e+00
+2 128 0.012396 1.5867 0.0e+00
+2 256 0.006198 1.5866 0.0e+00
+2 512 0.003099 1.5866 -5.8e-11
+3 8 0.406701 3.2536 0.0e+00
+3 16 0.201268 3.2203 0.0e+00
+3 32 0.100403 3.2129 0.0e+00
+3 64 0.050173 3.2111 0.0e+00
+3 128 0.025083 3.2106 0.0e+00
+3 192 0.016722 3.2105 0.0e+00
+split of the wall: share of the constant pair (k=0) and of all the OTHER swings, at small C=0.1/L and at pi/L (times L)
+2 64 C L=0.10 total 0.0984  constant pair 0.1000  others -0.0016
+2 64 C L=0.50 total 0.4612  constant pair 0.5000  others -0.0388
+2 64 C L=1.50 total 1.1494  constant pair 1.5000  others -0.3506
+2 64 C L=3.14 total 1.5868  constant pair 3.1413  others -1.5545
+2 256 C L=0.10 total 0.0984  constant pair 0.1000  others -0.0016
+2 256 C L=0.50 total 0.4612  constant pair 0.5000  others -0.0388
+2 256 C L=1.50 total 1.1493  constant pair 1.5000  others -0.3507
+2 256 C L=3.14 total 1.5866  constant pair 3.1416  others -1.5549
+3 32 C L=0.10 total 0.1970  constant pair 0.2000  others -0.0030
+3 32 C L=0.50 total 0.9248  constant pair 1.0000  others -0.0752
+3 32 C L=1.50 total 2.3170  constant pair 2.9997  others -0.6827
+3 32 C L=3.14 total 3.2129  constant pair 6.2807  others -3.0678
+3 96 C L=0.10 total 0.1970  constant pair 0.2000  others -0.0030
+3 96 C L=0.50 total 0.9247  constant pair 1.0000  others -0.0753
+3 96 C L=1.50 total 2.3160  constant pair 3.0000  others -0.6840
+3 96 C L=3.14 total 3.2107  constant pair 6.2829  others -3.0722
+tick of the angle t=C L (0..2pi, reflection-even states): H = -(g2 L^(2-d)/2) d^2/dt^2 + V
+3 g2 0.1 L 8 tick 0.146062 x L 1.1685 | wall removed 0.006250
+3 g2 0.1 L 16 tick 0.072768 x L 1.1643 | wall removed 0.003125
+3 g2 0.1 L 32 tick 0.036355 x L 1.1633 | wall removed 0.001562
+3 g2 0.1 L 64 tick 0.018174 x L 1.1631 | wall removed 0.000781
+3 g2 0.5 L 8 tick 0.221338 x L 1.7707 | wall removed 0.031249
+3 g2 0.5 L 16 tick 0.109846 x L 1.7575 | wall removed 0.015625
+3 g2 0.5 L 32 tick 0.054831 x L 1.7546 | wall removed 0.007812
+3 g2 0.5 L 64 tick 0.027404 x L 1.7539 | wall removed 0.003906
+2 g2 0.1 L 8 tick 0.121892 x L 0.9751 | wall removed 0.049999
+2 g2 0.1 L 16 tick 0.071953 x L 1.1512 | wall removed 0.049999
+2 g2 0.1 L 32 tick 0.054947 x L 1.7583 | wall removed 0.049999
+2 g2 0.1 L 64 tick 0.050635 x L 3.2407 | wall removed 0.049999
+2 g2 0.1 L 128 tick 0.049843 x L 6.3799 | wall removed 0.049999
+2 g2 0.1 L 256 tick 0.049804 x L 12.7497 | wall removed 0.049999
+2 g2 0.5 L 8 tick 0.264440 x L 2.1155 | wall removed 0.249995
+2 g2 0.5 L 16 tick 0.251047 x L 4.0168 | wall removed 0.249995
+2 g2 0.5 L 32 tick 0.248996 x L 7.9679 | wall removed 0.249995
+2 g2 0.5 L 64 tick 0.249121 x L 15.9437 | wall removed 0.249995
+2 g2 0.5 L 128 tick 0.249465 x L 31.9315 | wall removed 0.249995
+2 g2 0.5 L 256 tick 0.249707 x L 63.9250 | wall removed 0.249995
+neutral swing (same colour as C), untouched by C: 2 sin(pi/L): [np.float64(0.76537), np.float64(0.39018), np.float64(0.19603), np.float64(0.09814), np.float64(0.04908)]

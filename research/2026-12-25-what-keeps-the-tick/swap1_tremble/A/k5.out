@@ -1,0 +1,19 @@
+wall of the charged partners for one common swing C in every block, n x n blocks. n | plain join C=.5, pi | join turning with the swing: highest over C, times n
+4 1.458 29.15 | 0.4112 1.6450
+8 4.886 115.27 | 0.1998 1.5984
+16 18.945 460.42 | 0.0993 1.5894
+32 75.464 1841.38 | 0.0496 1.5873
+64 301.698 7365.38 | 0.0248 1.5868
+hand (each swing held by the spread of the others): lean tick of joined blocks
+c 0 {'2 dirs': np.float64(2.0), '3 dirs': np.float64(2.0), '4 dirs': np.float64(2.0)}
+c 0.3 {'2 dirs': np.float64(1.729), '3 dirs': np.float64(1.629), '4 dirs': np.float64(1.547)}
+c 1 {'2 dirs': np.float64(1.452), '3 dirs': np.float64(1.307), '4 dirs': np.float64(1.21)}
+c 4 {'2 dirs': np.float64(1.094), '3 dirs': np.float64(0.949), '4 dirs': np.float64(0.868)}
+c 100 {'2 dirs': np.float64(0.523), '3 dirs': np.float64(0.428), '4 dirs': np.float64(0.39)}
+sheet: real c = x^(-2/3), x = g2 x block side. tick/g2 = lean/(2 x^(2/3)); it should not depend on the cut
+x 0.125 c 4.0 lean 1.094 tick/g2 2.189
+x 0.5 c 1.59 lean 1.331 tick/g2 1.056
+x 1 c 1.0 lean 1.452 tick/g2 0.726
+x 2 c 0.63 lean 1.568 tick/g2 0.494
+x 4 c 0.4 lean 1.673 tick/g2 0.332
+x 8 c 0.25 lean 1.762 tick/g2 0.22
