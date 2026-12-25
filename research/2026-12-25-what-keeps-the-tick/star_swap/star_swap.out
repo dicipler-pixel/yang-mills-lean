@@ -1,0 +1,30 @@
+== B. grids with wrap: lowest level of the swapping half
+1 no star [-0.0, 0.0, 0.0, -0.0, -0.0]
+1 one seam [0.1522, 0.0384, 0.0096, 0.0024, 0.0006]
+1 random half of links [0.0609, 0.0154, 0.0077, 0.0019, 0.0002]
+1 random 10% of links [0.1218, 0.0307, 0.0058, 0.001, 0.0001]
+2 no star [-0.0, 0.0, 0.0, -0.0]
+2 one seam [0.1522, 0.0384, 0.0096, 0.0024]
+2 star every square [1.1716, 1.1716, 1.1716, 1.1716]
+2 random half of links [0.6721, 0.5479, 0.4503, 0.4147]
+2 random 10% of links [0.2861, 0.2675, 0.2172, 0.1998]
+3 no star [0.0, -0.0, -0.0, -0.0]
+3 one seam [0.5858, 0.1522, 0.0681, 0.0384]
+3 star every square [2.5359, 2.5359, 2.5359, 2.5359]
+3 random half of links [1.7386, 1.5123, 1.4576, 1.4329]
+3 random 10% of links [0.73, 0.7411, 0.712, 0.6738]
+closed form 4-2sqrt2 1.1715728752538097 6-2sqrt3 2.5358983848622456
+== C. does the swings' own rest energy choose the star? sum of sqrt(level)/2 per room
+2 no star 0.95804 star every square 0.96495 star costs 0.00691
+3 no star 1.19372 star every square 1.19747 star costs 0.00376
+== D. can an SU(2) door carry the star to a swing?
+around the square, half-spin sees [[(-1+0j), 0j], [0j, (-1+0j)]] swing sees [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]]
+== E. doubling tower, 6 neighbours each, start 6+6; floor 6-2sqrt5 = 1.5278640450004204
+rooms 24 new-half tick 2.8377 whole tick so far 2.8377 | one star only 0.2583 nbrs {np.float64(6.0)}
+rooms 48 new-half tick 2.5996 whole tick so far 2.5996 | one star only 0.1208 nbrs {np.float64(6.0)}
+rooms 96 new-half tick 2.3483 whole tick so far 2.3483 | one star only 0.0584 nbrs {np.float64(6.0)}
+rooms 192 new-half tick 2.0443 whole tick so far 2.0443 | one star only 0.0286 nbrs {np.float64(6.0)}
+rooms 384 new-half tick 1.8927 whole tick so far 1.8927 | one star only 0.0141 nbrs {np.float64(6.0)}
+rooms 768 new-half tick 1.7123 whole tick so far 1.7123 | one star only 0.007 nbrs {np.float64(6.0)}
+rooms 1536 new-half tick 1.6205 whole tick so far 1.6205 | one star only 0.0035 nbrs {np.float64(6.0)}
+rooms 3072 new-half tick 1.5646 whole tick so far 1.5646 | one star only 0.0017 nbrs {np.float64(6.0)}
